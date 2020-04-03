@@ -13,6 +13,7 @@ Las mediciones que realiza se suben a la nube y son parametrizadas y visibles me
 
 ## Especificaciones
 La idea consiste (tal como se puede observar en la figura adjunta), en módulos o dispositivos detectores que se pueden situar en cualquier lugar que se desee. Obtienen información y la reportan inmediatamente a la nube y desde ahí poder visualizar los datos en la web.
+https://drive.google.com/file/d/1sjHKf1G7uQ6cBeRAx8nLytXOK_yakbYR/view?usp=sharing
 
 
 
