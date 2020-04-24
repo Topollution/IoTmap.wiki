@@ -16,10 +16,23 @@ La idea consiste (tal como se puede observar en la figura adjunta), en módulos 
 
 ![](https://user-images.githubusercontent.com/63067642/80195894-d8a32c00-861c-11ea-9793-5da90e421ee2.png)
 
-
 ## Esquema por bloques
 ## Dispositivo SIM 808
 En la imagen se detalla los bloques del dispositivo SIM 808: Fuente de alimentación , sensores, microcontrolador Arduino Uno y la shield SIM 808 con la antena GPS integrada.
+
+![](https://user-images.githubusercontent.com/63067642/80198392-4c930380-8620-11ea-811a-cc318b8a9ee8.png)
+
+SIM808 MICROCONTROLADOR (rojo): En este shield está el arduino y SIM 808. Este último integra GPS y la conexión GPRS.
+
+PCB (azul): Alberga  diferentes circuitos.  Está el divisor de tensión para que arduino pueda hacer el cálculo de la batería y por otro lado están los sensores que perciben la información de la polución.
+
+FUENTE DE ALIMENTACIÓN (verde): 
+ Step-down (negro): Regula la tensión de la placa solar para cargar la batería y cuando la batería está llena, deja de 
+ cargar.
+ Bateria litio (naranja): Batería de litio de 1750mah. Esta es la encargada de alimentar todo el circuito.
+ Bateria (morado): Esta batería de 3,3V alimenta la shield SIM 808.
+
+
 
 
 
