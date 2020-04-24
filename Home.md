@@ -18,7 +18,7 @@ La idea consiste (tal como se puede observar en la figura adjunta), en módulos 
 
 
 ## Esquema por bloques
-#Dispositivo SIM 808
+## Dispositivo SIM 808
 En la imagen se detalla los bloques del dispositivo SIM 808: Fuente de alimentación , sensores, microcontrolador Arduino Uno y la shield SIM 808 con la antena GPS integrada.
 
 
