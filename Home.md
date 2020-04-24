@@ -45,6 +45,8 @@ FUENTE DE ALIMENTACIÓN (verde):
  cargar.
  Bateria litio (naranja): Batería de litio de 1750mah. Esta es la encargada de alimentar todo el circuito.
  Bateria (morado): Esta batería de 3,3V alimenta la shield SIM 808.
+## Dispositivo LoRa
+En la imagen se detalla los bloques funcionales del dispositivo LoRa: Fuente de alimentación , sensores, dispositivo Lora,  LoRa Gateway y GPS.
 
 
 
