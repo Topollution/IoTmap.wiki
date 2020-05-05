@@ -59,27 +59,64 @@ FUENTE DE ALIMENTACIÓN (verde):
 ## Dispositivo LoRa
 En la imagen se detalla los bloques funcionales del dispositivo LoRa: Fuente de alimentación , sensores, dispositivo Lora,  LoRa Gateway y GPS.
 
- ###Dispositivo LoRa
-![]
+![](https://user-images.githubusercontent.com/63067642/81105764-b19a0380-8f14-11ea-95f3-ab8d6efc0304.PNG)
 
-Verde
+
+Verde: 
 Comunicación y Controlador
-Azul
+Azul: 
 Fuente de Alimentación
-Morado
+Morado: 
 Sensor GPS
-Naranja
+Naranja:
 Medición (Conjunto de sensores)
 
-Berdea
+Berdea:
 Komunikazioa eta kontroladorea
-Azul
+Azul: 
 Elikatze iturria
-Morado
+Morado: 
 GPS sentsorea
-Naranja
+Naranja: 
 Neurketak (sentsore multzoa) 
 
+# PARTES/ATALAK
+
+** Dispositivo SIM 808**
+ 
+FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+
+Al ser autosuficiente no necesita enchufarse mediante cableado a nada, obtiene su potencia desde una placa fotovoltaica de una batería para acumular la energía y una fuente de alimentación conmutada para tramitar la potencia.
+
+Autosufizientea denez, ez du ezertarako kableen bidez entxufatu beharrik. Bere potentzia plaka fotovoltaiko batetik lortzen du eta bateria batean jasotzen du. Energia metatzeko eta elikadura iturri kommutatu batetik potentzia izapidetzeko.
+
+* PLACA SOLAR RS-15: Potencia max:15W. Corriente Max : 834mA. Voltaje Max: 18V.
+* LM2596 DC-DC step-down: DC-DC 7V 35V Step-down ajustable. CC/CV módulo de fuente de alimentación.
+* BATERÍA DE LITIO Rhino 1750:  2C,7.4V. Almacena la energía de la placa solar, para alimentar el módulo.
+
+MICROCONTROLADOR/MIKROKONTROLAGAILUA ARDUINO UNO
+
+CARACTERÍSTICAS/EZAUGARRIAK
+
+Es el microcontrolador encargado de gestionar la información de los sensores. Entre las partes más importantes del microcontrolador se tiene:
+• Un procesador programable ATmega328 que contiene una unidad lógica aritmética (ALU) y los registros necesarios para la ejecución de las operaciones, que soporta un conjunto de instrucciones reducido, optimizado y de alto rendimiento.
+• Memoria fash (no volátil), para almacenar los programas del usuario.
+• Memoria RAM para los datos del usuario.
+• Memoria ROM para datos persistentes.
+• Puertos de entradas/salidas digitales: 14 (De las cuales 6 son salidas PWM).
+• Puertos de entrada analógicos: 6.
+• Temporizadores internos.
+• Comunicación serial, I2C y SPI.
+• Estado de bajo consumo.
+El microcontrolador ejecuta las operaciones en sincronismo con una señal binaria de clock o reloj, a la velocidad de 16 MHz, que le provee un cristal de cuarzo.
+La placa Arduino contiene diversos componentes para convertirla en una tarjeta autónoma y completamente funcional, como:
+1. Puerto USB.
+2. Terminales digitales de entrada/salida
+3. Terminales para entrada de señales analógicas.
+4. Botón RESET de reiniciación.
+5. Conector de alimentación Jack con regulador de
+voltaje de 7-12V.
+![]
 
 
 
