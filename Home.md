@@ -116,7 +116,13 @@ La placa Arduino contiene diversos componentes para convertirla en una tarjeta a
 4. Botón RESET de reiniciación.
 5. Conector de alimentación Jack con regulador de
 voltaje de 7-12V.
-![]
+
+![](https://user-images.githubusercontent.com/63067642/81106789-76003900-8f16-11ea-9205-b10a22c745e2.PNG)
+
+6. Terminales de alimentación 5V para
+dispositivos externos.
+7. Leds indicadores de transmisión de datos
+
 
 
 
