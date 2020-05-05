@@ -1,23 +1,34 @@
 
-# INTRODUCCIÓN 
+# INTRODUCCIÓN/SARRERA
 Este proyecto consisten en realizar mediciones constantemente de los niveles de ruido y contaminación del aire de diferentes zonas urbanas. Asimismo estos datos serán gestionados y parametrizados en una Web que se ha creado explícitamente para ello y que nos reportará una visión gráfica del estado de contaminación en la ciudad. Esto permitirá mantener informada a la sociedad en general de la contaminación existente la ubicación del dispositivo. 
 Es un proyecto multidisciplinar llevado a cabo por alumnos de Don Bosco y de Zubiri Manteo. Los primeros se encargan de las mediciones y de llevar los datos a la nube, y los de Zubiri Manteo han diseñado el soporte web.
 
-# REQUERIMIENTOS
+Proiektu honen bidez, hiriguneetako zarata-mailak eta airearen kutsadura etengabe neurtu nahi dira. Era berean, datu horiek kudeatu eta parametrizatu egingo dira esplizituki zeregin hauek egingo dituen Web orri batean. Webgune horrek hiriko kutsadura-egoeraren ikuspegi grafikoa emango digu. Horri esker, erabiltzaileak gailuaren kokapenean dagoen kutsaduraren berri izango du noiz nahi. 
+Don Boscoko eta Zubiri Manteoko ikasleek aurrera eramandako diziplina anitzeko proiektua da. Lehenengoak datuak neurtu, prozesatu eta datu horiek hodeira eramateaz arduratzen dira, eta Zubiri Manteo taldekoek web orri funtzional eta praktiko bat egin  dute.
+
+
+# REQUERIMIENTOS/ESKAKIZUNAK
 La polución es un problema actual debido al aumento considerable en los últimos años. La OMS advierte de los efectos negativos que tiene en la salud de las personas. Con la idea de informar, concienciar y poder tomar medidas al respecto ha surgido este proyecto.
-
 Los dispositivos pueden ser de tipo LoRa o SIM808. Estos módulos se encargan de la medición de la calidad del aire. Mide en PPM,s (partículas por millón), cuanto mayor sea este dato, mayor será la contaminación en esa zona. Concretamente dispone de dos sensores los cuales detectan la concentración del monóxido de carbono (CO) y el dióxido de carbono (CO2). Además también va instalado un micrófono que detecta el nivel sonoro en decibelios que se encarga de medir la contaminación acústica.
-
 Otra característica importante es que es energéticamente autónomo. Su independencia de la alimentación gracias a la placa solar que tiene incorporada permite instalarlo en cualquier lugar, p. ej. en una farola, un poste, pared, etc.
 Las mediciones que realiza se suben a la nube y son parametrizadas y visibles mediante gráficos en la propia página web ToPollution, el cual está habilitada para añadir tantos dispositivos como se quiera.  Los datos pueden ser públicos o privados. Otros datos que se pueden conocer son: La ubicación de los dispositivos, el estado de la batería y la hora actualizada. 
 
-# ESPECIFICACIONES
+Gaur egun, poluzioa arazo larri bihurtu da, azken urteetan nabarmen handitu delako. Pertsonen osasunean dituen ondorio kaltegarriez ohartarazi du OMS-k. Munduko pertxonak informatzeko, kontzientziatzeko eta horri buruzko neurriak hartu ahal izateko asmoarekin sortu da proiektu hau.
+Gailuak LoRa edo SIM808 motakoak izan daitezke. Modulu horiek airearen kalitatea neurtzeaz arduratzen dira. Ppm-tan neurtzen da (partikulak milioi bakoitzeko); zenbat eta handiagoa izan datu horren balioa , orduan eta handiagoa izango da kutsadura eremu horretan. Zehazki, karbono monoxidoaren (Co) eta karbono dioxidoaren (CO2) kontzentrazioa detektatzen duten bi sentsore ditu. Horrez gain, soinuaren maila dezibelioetan neurtzen duen mikrofono bat ere instalatzen da, kutsadura akustikoa neurtzeaz arduratzen dena.
+Beste ezaugarri garrantzitsu bat da, energetikoki autonomoa dela. Eguzki-plakari esker bateria bat kargatzen du elikadura enegetiarekiko independentea lortuz , honekin edozein lekutan instalatu daiteke, adibidez, farola, zutoin, horma eta abarretan.
+Egiten dituen neurketak hodeira igotzen dira eta grafikoen bidez parametrizatutako datuak ikusgai daude ToPollution webgunean bertan. Webgune hori gaituta dago nahi adina gailu gehitzeko. Datuak publikoak edo pribatuak izan daitezke. Jakin daitezkeen beste datu batzuk hauek dira: gailuen kokapena(GPS) , bateriaren egoera eta eguneratutako ordua.
+
+
+# ESPECIFICACIONES/ZEHAZTAPENAK
 La idea consiste (tal como se puede observar en la figura adjunta), en módulos o dispositivos detectores que se pueden situar en cualquier lugar que se desee. Obtienen información y la reportan inmediatamente a la nube y desde ahí poder visualizar los datos en la web.
 
-![](https://user-images.githubusercontent.com/63067642/80195894-d8a32c00-861c-11ea-9793-5da90e421ee2.png)
+Ideia nagusia da modulu edo gailuak edozein tokitan kokatu daitekeela. Informazioa lortzen dute eta berehala bidaltzen dute hodeira, eta hortik datuak webgunean ikusi ahal izango dira.
 
-## Funcionamiento
+![](https://user-images.githubusercontent.com/63067642/80195894-d8a32c00-861c-11ea-9793-5da90e421ee2.png)
+## Funcionamiento/Funtzionamendua
 La plataforma IoT va a ser capaz de gestionar todos los dispositivos hardware para la obtención de los datos. Cada dispositivo IoT va a transmitir los datos de naturaleza diferente mediante un protocolo determinado. Un punto muy importante es que la plataforma será capaz de normalizar y procesar toda esa información para que el usuario lo pueda interpretar en la web.
+
+
 #### SIM 808
 Este módulo está  preparado para colocarlo en diferentes puntos, como farolas, etc, y de esta manera puede detectar los niveles de CO, CO2 y la contaminación acústica que hay en el punto de la ciudad donde esté colocado. Gracias al GPS integrado que tiene el shield SIM 808 se puede comprobar la ubicación del módulo. 
 Los datos recogidos por los sensores son gestionados mediante Arduino, el cual los calibra y ordena para su posterior envío a la nube. El shield (tarjeta de expansión) SIM 808 es el encargado de conectarse a internet mediante GPRS y envía los datos a la nube. 
@@ -47,6 +58,28 @@ FUENTE DE ALIMENTACIÓN (verde):
  Bateria (morado): Esta batería de 3,3V alimenta la shield SIM 808.
 ## Dispositivo LoRa
 En la imagen se detalla los bloques funcionales del dispositivo LoRa: Fuente de alimentación , sensores, dispositivo Lora,  LoRa Gateway y GPS.
+
+ ###Dispositivo LoRa
+![]
+
+Verde
+Comunicación y Controlador
+Azul
+Fuente de Alimentación
+Morado
+Sensor GPS
+Naranja
+Medición (Conjunto de sensores)
+
+Berdea
+Komunikazioa eta kontroladorea
+Azul
+Elikatze iturria
+Morado
+GPS sentsorea
+Naranja
+Neurketak (sentsore multzoa) 
+
 
 
 
