@@ -226,8 +226,10 @@ Para medir dos distintos gases se han utilizado dos distintos sensores, el CO se
 Características/Ezaugarriak
 
 * MQ-135: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO.
+![Captura gas](https://user-images.githubusercontent.com/63067642/81169010-60335800-8f98-11ea-992c-2ca0c8cf6e30.PNG)
 
 * MG-811: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO2.
+
 
 
 
