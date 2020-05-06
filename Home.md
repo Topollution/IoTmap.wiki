@@ -82,7 +82,7 @@ Neurketak (sentsore multzoa)
 
 # PARTES/ATALAK
 
-** Dispositivo SIM 808**
+### ** Dispositivo SIM 808**
  
 FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
 
@@ -94,7 +94,7 @@ Autosufizientea denez, ez du ezertarako kableen bidez entxufatu beharrik. Bere p
 * LM2596 DC-DC step-down: DC-DC 7V 35V Step-down ajustable. CC/CV módulo de fuente de alimentación.
 * BATERÍA DE LITIO Rhino 1750:  2C,7.4V. Almacena la energía de la placa solar, para alimentar el módulo.
 
-MICROCONTROLADOR/MIKROKONTROLAGAILUA ARDUINO UNO
+#### MICROCONTROLADOR/MIKROKONTROLAGAILUA ARDUINO UNO
 
 CARACTERÍSTICAS/EZAUGARRIAK
 
@@ -133,18 +133,95 @@ Cuenta con las terminales de energía de 5 V, lo que posibilita la alimentación
 
 ![](https://user-images.githubusercontent.com/63067642/81156336-235e6580-8f86-11ea-9fe9-00cbc32727f7.PNG)
 
-SIM 808 (Shield)
+#### SIM 808 (Shield)
 
 CARACTERÍSTICAS/EZAUGARRIAK
 
 Este módulo está  preparado para detectar los niveles de CO, CO2 y la contaminación acústica que hay en el punto donde esté colocado. Gracias al GPS integrado que tiene el shield SIM 808 se puede comprobar la ubicación del módulo.
   El módulo SIM808 es un módulo GSM / GPRS cuatribanda completo que combina la tecnología GPS para la navegación por satélite. El diseño compacto que integra GPRS y GPS en un paquete SMT ahorrará significativamente tiempo y costos para que los clientes desarrollen aplicaciones habilitadas para GPS. Con una interfaz estándar de la industria y función GPS, permite rastrear activos variables en cualquier ubicación y en cualquier momento con cobertura de señal.
 
-![]
 INTERFACES DE COMUNICACIÓN / Komunikazio-interfazeak
 
 Los datos recogidos por los sensores son gestionados mediante Arduino, el cual los calibra y ordena para su posterior envío a la nube. El shield (tarjeta de expansión) SIM 808 es el encargado de conectarse a internet mediante GPRS y envía los datos a la nube. Para esto es necesario una tarjeta telefónica (SIM).
-![]
+
+![](https://user-images.githubusercontent.com/63067642/81161310-ac2bd000-8f8b-11ea-879c-f9726c009247.PNG)
+
+### ** Dispositivo LoRa**
+
+FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+
+Al ser autosuficiente no necesita enchufarse mediante cableado a nada, obtiene su potencia desde una placa fotovoltaica de una batería para acumular la energía y dos fuentes de alimentación conmutadas para tramitar la potencia.
+
+Autosufizientea denez, ez du ezertarako kableen bidez entxufatu beharrik. Bere potentzia plaka fotovoltaiko batetik lortzen du eta bateria batean jasotzen du, energia metatzeko eta elikadura iturri kommutatu batetik potentzia izapidetzeko.
+
+* Panel fotovoltaico/Eguzki indar plaka:
+Con una potencia máxima de 5W a 17V, su objetivo principal es capturar energía solar para acumularla en una batería.
+
+Potentzia max 5Wkoa eta 17Vkoa da.
+
+* Fuentes conmutadas/Iturri konmutatuak:
+Esa potencia que capta el panel no se puede utilizar para cargar la batería directamente para poder hacerlo se integra una fuente de alimentación con entrada, salida, y triple ajuste. Esos tres ajustes son para obtener el voltaje, la intensidad que queremos y el voltaje de carga máxima para que no siga alimentando la batería. Se utiliza una segunda fuente igual para alimentar en controlador a 5V.
+
+Panelak hartzen duen potentzia hori ezin da  zuzenean erabili  bateria kargatzeko. Hau kargatu ahal izateko, elikadura-iturri bat integratzen da. Honen funtzioa sarrera, irteera eta doikuntza hirukoitza dauka. Hiru doikuntza horiek tentsioa, nahi dugun intentsitatearekin kargatu dezan  eta bateria karga maximoko tentsioa, konfiguratu daiteke. Bigarren iturria 5Veko  kontrolagailua elikatzeko erabiltzen da.
+
+* Batería/Bateria:
+Se utiliza una batería de tipo LiPo con una capacidad 2150mAh. Por esto son tan importantes las fuentes conmutadas, por la fragilidad de este tipo de baterías.
+
+2150 ma-ko edukiera duen LiPo motako bateria bat erabiltzen da. Horregatik iturri kommutatuak hain garrantzitsuak dira, bateria mota honen hauskortasuna oso handia dutelako.
+
+#### CONTROLADOR LORA/ LoRa KONTROLADOREA
+
+El controlador que utiliza este módulo es una placa esp-32 firebeetle con el objetivo de controlar todas las partes del módulo, por un lado capta los valores  de CO, CO2, dB (decibeles) y GPS, por otro calcula todas las mediciones para extraer el valor concreto.
+Además esta placa cuenta con wifi integrado por lo que permite conectarse a la nube de forma inalámbrica.
+
+#### LORA SHIELD
+
+Es una segunda placa muy similar al controlador que se encaja sobre el. Este shield otorga tecnología LoRa (Long Range) de radiofrecuencia de muy bajo consumo, por lo que el módulo utiliza esta tecnología para comunicarse. 
+
+Bigarren plaka bat da, bere gainean sartzen den kontrolatzailearen oso antzekoa. Shield honek kontsumo oso baxuko irrati-frekuentziako LoRa (Long Range) teknologia ematen du, beraz, moduluak komunikatzeko teknologia hau erabiltzen du.
+
+CARACTERÍSTICAS/EZAUGARRIAK
+
+-Alimentación: 3-5V.
+-Alta tolerancia a las interferencias.
+-Alta sensibilidad para recibir datos (-168dB).
+-Basado en modulación “chirp“.
+-Bajo Consumo (hasta 10 años con una batería*).
+
+INTERFACES DE COMUNICACIÓN/KOMUNIKAZIO-INTERFAZEA
+
+-Largo alcance hasta 10 km.
+-Baja transferencia de datos (hasta 255 bytes).
+-Conexión punto a punto.
+-Frecuencias de trabajo:  868 Mhz en Europa, 915 Mhz en América, y 433 Mhz en Asia. 
+
+Mediante este módulo LoRa, se obtiene la información y es enviada a otro modulo igual que hace la función de gateway el cual lo sube a la web.
+
+#### LoRa RECEPTOR
+
+Esta tecnología requiere de otro dispositivo del mismo tipo al mencionado, requiere un receptor, se utiliza otro controlador con shield para recibir esos datos, una vez los reciba desde una distancia máxima de 10 km esta placa con conectividad wifi lo subirá a la nube.
+
+
+# MEDICIONES/NEURKETAK
+
+Los dos  módulos, tanto SIM 808 como LoRa, constan de una serie de sensores para medir distintos valores, dos de los sensores son de gases, CO y CO2 luego hay un sonómetro para medir el ruido y por último un módulo GPS para conocer la localización exacta.
+
+#### SONOMETRO/SONOMETROA
+
+Se trata de el sensor de contaminación acústica, utilizamos el sensor max-9814, para obtener su valor en dB (decibeles, unidad estandarizada) se hacen 10 mediciones del sensor, luego se separan las señales alternas y directas (porque el micrófono trabaja con un offset), se rectifican las alternas y finalmente se hace una media de todas y multiplica por un dígito para enviarlo como dB.
+
+Caracteristicas /Ezaugarriak
+
+Este sensor de sonido incluye un micrófono electret de 20 a 20Khz, para la amplificación utiliza un MAX 9814 que cuenta con una importante reducción de ruido.
+
+
+
+
+
+
+
+
+
 
 
 
