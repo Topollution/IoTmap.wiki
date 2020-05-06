@@ -59,7 +59,7 @@ FUENTE DE ALIMENTACIÓN (verde):
 ## Dispositivo LoRa
 En la imagen se detalla los bloques funcionales del dispositivo LoRa: Fuente de alimentación , sensores, dispositivo Lora,  LoRa Gateway y GPS.
 
-![](https://user-images.githubusercontent.com/63067642/81105764-b19a0380-8f14-11ea-95f3-ab8d6efc0304.PNG)
+![](https://user-images.githubusercontent.com/63067642/81154182-f4df8b00-8f83-11ea-9cab-ac7b86593fb3.PNG)
 
 
 Verde: 
@@ -122,6 +122,15 @@ voltaje de 7-12V.
 6. Terminales de alimentación 5V para
 dispositivos externos.
 7. Leds indicadores de transmisión de datos
+
+INTERFACES DE COMUNICACIÓN / Komunikazio-interfazeak
+USB tipo B y micro B
+El puerto USB, cuenta con un conector estándar de tipo B o micro B, según el modelo de placa, para la transmisión serial de datos de forma bidireccional.
+Permite la conexión de la placa a una computadora para la transferencia del programa compilado, lo que facilita su programación.
+Cuenta con las terminales de energía de 5 V, lo que posibilita la alimentación independiente de la placa por el puerto USB, por lo que no es necesario otra fuente de alimentación.
+
+![]
+
 
 
 
