@@ -229,6 +229,11 @@ Características/Ezaugarriak
 ![Captura gas](https://user-images.githubusercontent.com/63067642/81169010-60335800-8f98-11ea-992c-2ca0c8cf6e30.PNG)
 
 * MG-811: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO2.
+![Captura gas2](https://user-images.githubusercontent.com/63067642/81169120-97096e00-8f98-11ea-9cc3-e2d593dbdcc6.PNG)
+
+#### CALIBRACIÓN/KALIBRAZIOA
+Estos módulos están formados por una resistencia electroquímica la cual necesita calentarse para alcanzar su temperatura óptima de trabajo. El tiempo estimado es de 24-48H.
+
 
 
 
