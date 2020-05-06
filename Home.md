@@ -234,6 +234,9 @@ Características/Ezaugarriak
 #### CALIBRACIÓN/KALIBRAZIOA
 Estos módulos están formados por una resistencia electroquímica la cual necesita calentarse para alcanzar su temperatura óptima de trabajo. El tiempo estimado es de 24-48H.
 
+![Captura ERRE GAS](https://user-images.githubusercontent.com/63067642/81169771-b48b0780-8f99-11ea-8299-819bd1e334d7.PNG)
+
+
 
 
 
