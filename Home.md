@@ -217,6 +217,17 @@ Este sensor de sonido incluye un micrófono electret de 20 a 20Khz, para la ampl
 ![Captura MICRO](https://user-images.githubusercontent.com/63067642/81166480-f913a480-8f93-11ea-8c44-29e8e415499a.PNG)
 #### CALIBRACIÓN/KALIBRAZIOA
 ![sensor](https://user-images.githubusercontent.com/63067642/81166755-527bd380-8f94-11ea-8393-4084b183ac5f.png)
+![senso 2](https://user-images.githubusercontent.com/63067642/81166762-560f5a80-8f94-11ea-9714-12eb1b647ae9.png)
+
+#### GASES/GASAK
+
+Para medir dos distintos gases se han utilizado dos distintos sensores, el CO se mide mediante el sensor MQ-135 y el CO2 mediante el MG-811, y pese a ser distintos en cuanto a la familia y a cómo medirlos el funcionamiento es exactamente el mismo. Ambos sensores consisten en una resistencia electro-química que reacciona al entrar en contacto con otros gases y hacen que el valor de la resistencia cambie. Para que esto sea posible deben estar funcionando a una temperatura óptima, por lo que tienen una segunda resistencia interna para calentar los módulos. Y para hacer mediciones estables tienen que estar constantemente encendidas. Para captar el valor se realizan varias mediciones seguidas, se hace una media y se mapean para enviarlo en la unidad deseada, partículas por millón (PPM).
+
+Características/Ezaugarriak
+
+* MQ-135: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO.
+
+* MG-811: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO2.
 
 
 
