@@ -124,12 +124,31 @@ dispositivos externos.
 7. Leds indicadores de transmisión de datos
 
 INTERFACES DE COMUNICACIÓN / Komunikazio-interfazeak
+
 USB tipo B y micro B
+
 El puerto USB, cuenta con un conector estándar de tipo B o micro B, según el modelo de placa, para la transmisión serial de datos de forma bidireccional.
 Permite la conexión de la placa a una computadora para la transferencia del programa compilado, lo que facilita su programación.
 Cuenta con las terminales de energía de 5 V, lo que posibilita la alimentación independiente de la placa por el puerto USB, por lo que no es necesario otra fuente de alimentación.
 
+![](https://user-images.githubusercontent.com/63067642/81156336-235e6580-8f86-11ea-9fe9-00cbc32727f7.PNG)
+
+SIM 808 (Shield)
+
+CARACTERÍSTICAS/EZAUGARRIAK
+
+Este módulo está  preparado para detectar los niveles de CO, CO2 y la contaminación acústica que hay en el punto donde esté colocado. Gracias al GPS integrado que tiene el shield SIM 808 se puede comprobar la ubicación del módulo.
+  El módulo SIM808 es un módulo GSM / GPRS cuatribanda completo que combina la tecnología GPS para la navegación por satélite. El diseño compacto que integra GPRS y GPS en un paquete SMT ahorrará significativamente tiempo y costos para que los clientes desarrollen aplicaciones habilitadas para GPS. Con una interfaz estándar de la industria y función GPS, permite rastrear activos variables en cualquier ubicación y en cualquier momento con cobertura de señal.
+
 ![]
+INTERFACES DE COMUNICACIÓN / Komunikazio-interfazeak
+
+Los datos recogidos por los sensores son gestionados mediante Arduino, el cual los calibra y ordena para su posterior envío a la nube. El shield (tarjeta de expansión) SIM 808 es el encargado de conectarse a internet mediante GPRS y envía los datos a la nube. Para esto es necesario una tarjeta telefónica (SIM).
+![]
+
+
+
+
 
 
 
