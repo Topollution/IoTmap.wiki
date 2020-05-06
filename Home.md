@@ -213,6 +213,9 @@ Se trata de el sensor de contaminación acústica, utilizamos el sensor max-9814
 Caracteristicas /Ezaugarriak
 
 Este sensor de sonido incluye un micrófono electret de 20 a 20Khz, para la amplificación utiliza un MAX 9814 que cuenta con una importante reducción de ruido.
+![Captura MICRO](https://user-images.githubusercontent.com/63067642/81166480-f913a480-8f93-11ea-8c44-29e8e415499a.PNG)
+#### CALIBRACIÓN/KALIBRAZIOA
+
 
 
 
