@@ -362,7 +362,7 @@ En este apartado  se  va describir la electrónica  que forma los módulos del s
 Atal honetan shield SIM 808 eta LoRa moduluak osatzen dituen elektronika deskribatuko da. Sentsoreen eta mikrokontrolagailuaren arteko konexioa ikus daiteke.
 
 ### Dispositivo SIM 808
-
+![esq elec sim808](https://user-images.githubusercontent.com/63067642/81282965-33e10f80-905c-11ea-9220-58bb934bc6f5.PNG)
 ### Dispositivo LoRa
 
 
