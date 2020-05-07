@@ -348,6 +348,14 @@ LoRa moduluak probatu ahal izateko, luzeera probak egin ziren, garrantzitsua  ba
 Soinu-sentsorea atzeko planoko zarata neurtuz eta zarata erpinak sortuz doitu zen, eta soinu-neurgailua duen aplikazioarekin ere alderatu zen haren zehaztasuna ziurtatzeko.
 Gasaren sentsoreak bi metodoren bidez egokitu ziren. Alde batetik, gailua automobilgintzako lantegira eraman genuen eta bertan izan genuen erantzuna egiaztatu nahi genuen, oso sentikorrak ziren beste gasekin neurtzen duen airea nahastua egon behar zuela ikusi genuen neuketa egonkorrak izateko. Beste sentsorea egokitzeko beste ikasle batzuek erabiltzen zuten CO2-ko sentsore batekin konparaketak eginez kalibratu genuen.
 Panel fotovoltaikoak lau Watt erdiko erresistentziekin eta multimetroarekin egin ziren neuketak sortzen zuen energia kalkulatzeko. Jarraian DC-DC bihurgailuak doitu ziren, panelak hornidura hornitzaileekin ordezkatuz.
+## 5.1 Diseño de la PCB/PCB.aren diseinua
+La PCB se ha diseñado para conectar y sujetar los sensores, para mantener su robustez y la información recibida vaya al microcontrolador.
+Con la máquina Board-Master LPKF ProtoMat S62 se ha llevado a cabo el ruteado de la PCB (figura 1 y 2). 
+Con el programa circuit cam se ha  creado el archivo para posteriormente realizar el correcto ruteo de la PCB. 
+
+PCB plaka hau  konektatzeko eta handik arduinora datuak bidaltzeko egina izan da.
+Board-Master LPKF ProtoMat S62-ren bidez egin da plakaren muntaia, eta Circuit-Cam programa bidez editatu da gure beharren arabera editatuz.
+
 
 # 6.Mejoras y conclusiones/Hobekuntzak eta ondorioak
 La caja de metacrilato  es adecuada para hacer visible la electrónica del módulo, pero teniendo en cuenta  las inclemencias de la metodología, sería conveniente hacerla perfectamente estanca para que el agua no llegue de ninguna forma al interior.
