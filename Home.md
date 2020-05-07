@@ -326,6 +326,11 @@ En este apartado se analizan los distintos consumos del dispositivo así como la
 
 Atal honetan, gailuaren kontsumoak aztertzen dira eta baita ere zer potentzia sor dezakeen ere. Ez dira datu teorikoak, baizik eta amaitutako gailuan egindako neurketen emaitzak dira.
 
+## 4.2.Dispositivo SIM 808
+![tabla1](https://user-images.githubusercontent.com/63067642/81277656-fdec5d00-9054-11ea-9f2f-484cd931e6e1.PNG)
+## 4.3.Dispositivo LoRa
+
+
 
 
 
