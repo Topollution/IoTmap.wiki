@@ -1,3 +1,4 @@
+                                        # ToPollution
 
 # 1.INTRODUCCIÓN/SARRERA
 Este proyecto consisten en realizar mediciones constantemente de los niveles de ruido y contaminación del aire de diferentes zonas urbanas. Asimismo estos datos serán gestionados y parametrizados en una Web que se ha creado explícitamente para ello y que nos reportará una visión gráfica del estado de contaminación en la ciudad. Esto permitirá mantener informada a la sociedad en general de la contaminación existente la ubicación del dispositivo. 
@@ -329,6 +330,31 @@ Atal honetan, gailuaren kontsumoak aztertzen dira eta baita ere zer potentzia so
 ## 4.2.Dispositivo SIM 808
 ![tabla1](https://user-images.githubusercontent.com/63067642/81277656-fdec5d00-9054-11ea-9f2f-484cd931e6e1.PNG)
 ## 4.3.Dispositivo LoRa
+![tabla2](https://user-images.githubusercontent.com/63067642/81277890-4c016080-9055-11ea-8747-301970fe1daa.PNG)
+
+# 5.Puesta a punto y testeo/Doitatze eta testatzea
+Una vez probados y montados todas las partes faltaba solo juntarlo y ajustarlo todo.
+Para testear el gps fue necesario trabajar junto a una ventan o incluso saliendo del edificio, ya que la señal no atraviesa eficazmente las paredes, y eso hizo más difícil evitar todos los valores a la vez.
+Para testear los módulos LoRa se hizo una prueba de alcance, era importante saber la capacidad real de esta tecnología. para realizar la prueba situamos el receptor en la fachada del centros escolar y se llevó el emisor al monte de enfrente. Fue una prueba satisfactoria en la que se alcanzó una distancia de 5km y en la que descubrimos que con obstáculos la señal se perdía. 
+El sensor de sonido fue ajustado midiendo ruido de fondo y creando picos de ruido con la voz, además fue comparada con una app de sonómetro para certificar su precisión.
+Los sensores de gas fueron ajustados por dos métodos, por un lado se llevó el dispositivo al taller de automoción en donde queríamos comprobar la respuesta que tenían, resultaron muy sensibles al contacto con otros gases pero también que el aire que mide tiene que estar mezclado para ser estable. el otro método par ajustarlos se realizó solo con un sensor, el centro tuvo acceso a un proyecto anterior de un medidor de CO2 y lo utilizamos para calibrar el sensor.
+Los paneles fotovoltaicos fueron testeados con cuatro resistencias de medio vatio y un multímetro, seguidamente se realizó el ajuste de los conversores DC-DC sustituyendo los paneles por fuentes de alimentación.
+
+Pieza guztiak probatu eta muntatu ondoren, geratzen zen bakarra dena bateratzea eta egokitzea zen.
+Gps probatzeko beharrezkoa izan zen leiho baten ondoan lan egitea edo baita eraikinetik ateratzea ere, seinaleak ez baititu hormamen arteko konexioa modu eraginkorrean gurutzatzen eta horrek zailagoa egiten zuen balioak lortzea.
+LoRa moduluak probatu ahal izateko, luzeera probak egin ziren, garrantzitsua  bai zen teknologia honen benetako gaitasuna ezagutzea. Proba egiteko, hargailua ikastetxeetako fatxadan kokatu genuen eta igorlea kontrako mendira eraman genuen. Proba egokia izan zen, 5 km-ko distantzia lortu zen, gainera ikusi genuen oztopoekin seinalea erraz galtzen zela.
+Soinu-sentsorea atzeko planoko zarata neurtuz eta zarata erpinak sortuz doitu zen, eta soinu-neurgailua duen aplikazioarekin ere alderatu zen haren zehaztasuna ziurtatzeko.
+Gasaren sentsoreak bi metodoren bidez egokitu ziren. Alde batetik, gailua automobilgintzako lantegira eraman genuen eta bertan izan genuen erantzuna egiaztatu nahi genuen, oso sentikorrak ziren beste gasekin neurtzen duen airea nahastua egon behar zuela ikusi genuen neuketa egonkorrak izateko. Beste sentsorea egokitzeko beste ikasle batzuek erabiltzen zuten CO2-ko sentsore batekin konparaketak eginez kalibratu genuen.
+Panel fotovoltaikoak lau Watt erdiko erresistentziekin eta multimetroarekin egin ziren neuketak sortzen zuen energia kalkulatzeko. Jarraian DC-DC bihurgailuak doitu ziren, panelak hornidura hornitzaileekin ordezkatuz.
+
+# 6.Mejoras y conclusiones/Hobekuntzak eta ondorioak
+La caja de metacrilato  es adecuada para hacer visible la electrónica del módulo, pero teniendo en cuenta  las inclemencias de la metodología, sería conveniente hacerla perfectamente estanca para que el agua no llegue de ninguna forma al interior.
+Por otro lado los sensores tiene que estar en contacto con el aire para que hagan las mediciones, por ello los sensores habría que ajustar al hueco y el micrófono taparlo con una esponja para evitar interferencias del viento.
+
+Metakrilatozko kaxa egokia da moduluaren elektronika ikusarazteko, baina guztiz babestua egoteko uretatik kaxa estankoa izan behar zuen. 
+Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al izateko. Horregatik, sentsoreak zulora egokitu dira. Mikrofonoak, haizearen interferentziak saihesteko, espuma batekin estaltzea konmenigarria izango litzateke. Sentsoreak ez bustitzeko ere beste neurri bat hartu genuen, alboetako metakrilatoak zentimetro erdi bat luzatu genituen tantak azpian kokatuta dauden sentsoreak ez bustitzeko.
+
+
 
 
 
