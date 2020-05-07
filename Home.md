@@ -349,12 +349,19 @@ Soinu-sentsorea atzeko planoko zarata neurtuz eta zarata erpinak sortuz doitu ze
 Gasaren sentsoreak bi metodoren bidez egokitu ziren. Alde batetik, gailua automobilgintzako lantegira eraman genuen eta bertan izan genuen erantzuna egiaztatu nahi genuen, oso sentikorrak ziren beste gasekin neurtzen duen airea nahastua egon behar zuela ikusi genuen neuketa egonkorrak izateko. Beste sentsorea egokitzeko beste ikasle batzuek erabiltzen zuten CO2-ko sentsore batekin konparaketak eginez kalibratu genuen.
 Panel fotovoltaikoak lau Watt erdiko erresistentziekin eta multimetroarekin egin ziren neuketak sortzen zuen energia kalkulatzeko. Jarraian DC-DC bihurgailuak doitu ziren, panelak hornidura hornitzaileekin ordezkatuz.
 ## 5.1 Diseño de la PCB/PCB.aren diseinua
+
+Se ha utilizando PROTEUS para la simulación del circuito, teniendo en cuenta el ancho de las pistas y el pinout de los módulos para su correcto funcionamiento. 
+
+Proteus erabili da zirkuitua simulatzeko, kontuan hartuta pisten zabalera eta moduluen pin-out-a, behar bezala funtziona dezaten. 
+
 La PCB se ha diseñado para conectar y sujetar los sensores, para mantener su robustez y la información recibida vaya al microcontrolador.
-Con la máquina Board-Master LPKF ProtoMat S62 se ha llevado a cabo el ruteado de la PCB (figura 1 y 2). 
+Con la máquina Board-Master LPKF ProtoMat S62 se ha llevado a cabo el ruteado de la PCB. 
 Con el programa circuit cam se ha  creado el archivo para posteriormente realizar el correcto ruteo de la PCB. 
 
 PCB plaka hau  konektatzeko eta handik arduinora datuak bidaltzeko egina izan da.
 Board-Master LPKF ProtoMat S62-ren bidez egin da plakaren muntaia, eta Circuit-Cam programa bidez editatu da gure beharren arabera editatuz.
+
+![circuit cam](https://user-images.githubusercontent.com/63067642/81332514-7a0d9180-90a3-11ea-970e-38ccb32700f5.PNG)
 
 
 # 6.Mejoras y conclusiones/Hobekuntzak eta ondorioak
