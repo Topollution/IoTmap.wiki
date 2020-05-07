@@ -363,6 +363,14 @@ Atal honetan shield SIM 808 eta LoRa moduluak osatzen dituen elektronika deskrib
 
 ### Dispositivo SIM 808
 ![esq elec sim808](https://user-images.githubusercontent.com/63067642/81282965-33e10f80-905c-11ea-9220-58bb934bc6f5.PNG)
+
+![jconexion electrica](https://user-images.githubusercontent.com/63067642/81329831-66602c00-909f-11ea-857f-a5e56c2ac79d.png)
+
+Los sensores son alimentados a 5V, linea roja, masa linea negra y la información de cada uno: CO linea azul al pin de arduino A0, CO2 linea verde al pin de arduino A1 y el sensor de audio linea morada al pin de arduino A2.
+Shield SIM 808 es alimentado por 5V y masa por el microcontrolador de Arduino, pero  necesita una bateria de 3,7V para el chip SIM 808 FONA.
+
+Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza masa izanik.  Co marra urdina A0 arduinoaren pinean, CO2 marra berdea A1 arduinoaren pinean eta audio-marra morea A2 arduinoaren pinean kokatuta daude.
+
 ### Dispositivo LoRa
 ![esq elec  LoRa](https://user-images.githubusercontent.com/63067642/81283075-5c690980-905c-11ea-81a7-deef4c5fb568.PNG)
 
