@@ -334,7 +334,7 @@ Atal honetan, gailuaren kontsumoak aztertzen dira eta baita ere zer potentzia so
 ## 4.3.Dispositivo LoRa
 ![tabla2](https://user-images.githubusercontent.com/63067642/81277890-4c016080-9055-11ea-8747-301970fe1daa.PNG)
 
-# 5.Puesta a punto y testeo/Doitatze eta testatzea
+# 5.Puesta a punto y testeo/Martxan jartzea eta testatzea
 Una vez probados y montados todas las partes faltaba solo juntarlo y ajustarlo todo.
 Para testear el gps fue necesario trabajar junto a una ventan o incluso saliendo del edificio, ya que la señal no atraviesa eficazmente las paredes, y eso hizo más difícil evitar todos los valores a la vez.
 Para testear los módulos LoRa se hizo una prueba de alcance, era importante saber la capacidad real de esta tecnología. para realizar la prueba situamos el receptor en la fachada del centros escolar y se llevó el emisor al monte de enfrente. Fue una prueba satisfactoria en la que se alcanzó una distancia de 5km y en la que descubrimos que con obstáculos la señal se perdía. 
@@ -354,7 +354,14 @@ Se ha utilizando PROTEUS para la simulación del circuito para el dispositivo SI
 
 Proteus erabili da zirkuitua simulatzeko,bai SIM 808 eta LORa dispositiboetan, kontuan hartuta pisten zabalera eta moduluen pin-out-a, behar bezala funtziona dezaten. 
 
+SIM 808
+
 ![prote sim808](https://user-images.githubusercontent.com/63067642/81333393-d91fd600-90a4-11ea-881a-61a3e817d5d9.PNG)
+
+LoRa
+
+![prote lora](https://user-images.githubusercontent.com/63067642/81333407-dc1ac680-90a4-11ea-8fd1-7e387580a17a.PNG)
+
 
 La PCB se ha diseñado para conectar y sujetar los sensores, para mantener su robustez y la información recibida vaya al microcontrolador.
 Con la máquina Board-Master LPKF ProtoMat S62 se ha llevado a cabo el ruteado de la PCB. 
@@ -364,6 +371,10 @@ PCB plaka hau  konektatzeko eta handik arduinora datuak bidaltzeko egina izan da
 Board-Master LPKF ProtoMat S62-ren bidez egin da plakaren muntaia, eta Circuit-Cam programa bidez editatu da gure beharren arabera editatuz.
 
 ![circuit cam](https://user-images.githubusercontent.com/63067642/81332514-7a0d9180-90a3-11ea-970e-38ccb32700f5.PNG)
+
+## 5.2.Puesta a punto/Martxan jartzea
+
+
 
 
 # 6.Mejoras y conclusiones/Hobekuntzak eta ondorioak
