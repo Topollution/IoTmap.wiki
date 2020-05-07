@@ -363,17 +363,23 @@ LoRa
 ![prote lora](https://user-images.githubusercontent.com/63067642/81333407-dc1ac680-90a4-11ea-8fd1-7e387580a17a.PNG)
 
 
-La PCB se ha diseñado para conectar y sujetar los sensores, para mantener su robustez y la información recibida vaya al microcontrolador.
+
 Con la máquina Board-Master LPKF ProtoMat S62 se ha llevado a cabo el ruteado de la PCB. 
 Con el programa circuit cam se ha  creado el archivo para posteriormente realizar el correcto ruteo de la PCB. 
 
-PCB plaka hau  konektatzeko eta handik arduinora datuak bidaltzeko egina izan da.
+
 Board-Master LPKF ProtoMat S62-ren bidez egin da plakaren muntaia, eta Circuit-Cam programa bidez editatu da gure beharren arabera editatuz.
 
 ![circuit cam](https://user-images.githubusercontent.com/63067642/81332514-7a0d9180-90a3-11ea-970e-38ccb32700f5.PNG)
 
 ## 5.2.Puesta a punto/Martxan jartzea
+
+La PCB se ha diseñado para conectar y sujetar los sensores, para mantener su robustez y la información recibida vaya al microcontrolador.
+
+PCB plaka sentsoreak konektatzeko eta hauek eltzeko eginaizan da. Baita handik  datuak mikrokontrolagailura bidaltzeko.
+
 ![sensores](https://user-images.githubusercontent.com/63067642/81334789-e1791080-90a6-11ea-9238-b8dceb65955d.PNG)
+![sensores 2](https://user-images.githubusercontent.com/63067642/81334799-e5a52e00-90a6-11ea-9b9f-b081b13ef839.PNG)
 
 
 
