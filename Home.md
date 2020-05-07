@@ -321,6 +321,12 @@ Modulu horiek erresistentzia elektrokimiko batez osatuta daude, eta berotu egin 
 
 ![Captura ERRE GAS](https://user-images.githubusercontent.com/63067642/81169771-b48b0780-8f99-11ea-8299-819bd1e334d7.PNG)
 
+# 4.CALCULOS/KALKULOAK
+En este apartado se analizan los distintos consumos del dispositivo así como la potencia que es capaz de producir. No son datos teóricos sino que los resultados de mediciones en el dispositivo terminado.
+
+Atal honetan, gailuaren kontsumoak aztertzen dira eta baita ere zer potentzia sor dezakeen ere. Ez dira datu teorikoak, baizik eta amaitutako gailuan egindako neurketen emaitzak dira.
+
+
 
 
 
