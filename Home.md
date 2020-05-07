@@ -364,6 +364,7 @@ Atal honetan shield SIM 808 eta LoRa moduluak osatzen dituen elektronika deskrib
 ### Dispositivo SIM 808
 ![esq elec sim808](https://user-images.githubusercontent.com/63067642/81282965-33e10f80-905c-11ea-9220-58bb934bc6f5.PNG)
 ### Dispositivo LoRa
+![esq elec  LoRa](https://user-images.githubusercontent.com/63067642/81283075-5c690980-905c-11ea-81a7-deef4c5fb568.PNG)
 
 
 
