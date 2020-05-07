@@ -272,13 +272,13 @@ Esta tecnología requiere de otro dispositivo del mismo tipo al mencionado, requ
 Teknologia horrek, mota bereko beste gailu bat behar du. Kontrolagailu bat erabiltzen da datu horiek jasotzeko, eta gehienez ere 10 km-ko distantziatik jasotzen dituenean. Wifi konektagarritasuna duen plaka horrek hodeira igoko du.
 
 
-# 4.MEDICIONES/NEURKETAK
+## 3.2.3.SENSORES/SENTSOREAK
 
-Los dos  módulos, tanto SIM 808 como LoRa, constan de una serie de sensores para medir distintos valores, dos de los sensores son de gases, CO y CO2 luego hay un sonómetro para medir el ruido y por último un módulo GPS para conocer la localización exacta.
+Los dos  módulos, tanto SIM 808 como LoRa, utilizan los mismos sensores para medir distintos valores, dos de los sensores son de gases, CO y CO2 luego hay un sonómetro para medir el ruido y por último un módulo GPS para conocer la localización exacta.
 
 Bi moduluek, SIM 808k eta LoRak, hainbat balio neurtzeko sentsoreak dituzte, bi sentsore gasenak dira, Co eta CO2, gero sonometro bat dago zarata neurtzeko eta azkenik GPS modulu bat kokapen zehatza ezagutzeko.
 
-### 4.1.SONOMETRO/SONOMETROA
+### 3.2.3.1.SONOMETRO/SONOMETROA
 
 Se trata de el sensor de contaminación acústica, utilizamos el sensor max-9814, para obtener su valor en dB (decibeles, unidad estandarizada) se hacen 10 mediciones del sensor, luego se separan las señales alternas y directas (porque el micrófono trabaja con un offset), se rectifican las alternas y finalmente se hace una media de todas y multiplica por un dígito para enviarlo como dB.
 
@@ -292,11 +292,11 @@ Este sensor de sonido incluye un micrófono electret de 20 a 20Khz, para la ampl
 
 Soinu-sentsore horrek mikrofono electret bat du 20 hz-tik 20Khz-ra bitarteko soinuak detektatzen dituena,  anplifikaziorako Max 9814 bat erabiltzen du, zarata asko murrizten duena.
 
-#### 4.1.1.CALIBRACIÓN/KALIBRAZIOA
+#### 3.2.3.1.1.CALIBRACIÓN/KALIBRAZIOA
 ![sensor](https://user-images.githubusercontent.com/63067642/81166755-527bd380-8f94-11ea-8393-4084b183ac5f.png)
 ![senso 2](https://user-images.githubusercontent.com/63067642/81166762-560f5a80-8f94-11ea-9714-12eb1b647ae9.png)
 
-### 4.2.GASES/GASAK
+### 3.2.3.2.GASES/GASAK
 
 Para medir dos distintos gases se han utilizado dos distintos sensores, el CO se mide mediante el sensor MQ-135 y el CO2 mediante el MG-811, y pese a ser distintos en cuanto a la familia y a cómo medirlos el funcionamiento es exactamente el mismo. Ambos sensores consisten en una resistencia electro-química que reacciona al entrar en contacto con otros gases y hacen que el valor de la resistencia cambie. Para que esto sea posible deben estar funcionando a una temperatura óptima, por lo que tienen una segunda resistencia interna para calentar los módulos. Y para hacer mediciones estables tienen que estar constantemente encendidas. Para captar el valor se realizan varias mediciones seguidas, se hace una media y se mapean para enviarlo en la unidad deseada, partículas por millón (PPM).
 
@@ -314,7 +314,7 @@ MQ135: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabilt
 
 MG811: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabiltzen dena. Ezaugarriak ikusita, egokia da CO2 detektatzeko.
 
-#### 4.2.1.CALIBRACIÓN/KALIBRAZIOA
+#### 3.2.3.2.1.CALIBRACIÓN/KALIBRAZIOA
 Estos módulos están formados por una resistencia electroquímica la cual necesita calentarse para alcanzar su temperatura óptima de trabajo. El tiempo estimado es de 24-48H.
 
 Modulu horiek erresistentzia elektrokimiko batez osatuta daude, eta berotu egin behar dira laneko tenperatura optimoa lortzeko. Neurketak egiteko 24-48 ordu berotzen egon behar dira.
