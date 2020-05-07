@@ -357,9 +357,9 @@ Metakrilatozko kaxa egokia da moduluaren elektronika ikusarazteko, baina guztiz 
 Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al izateko. Horregatik, sentsoreak zulora egokitu dira. Mikrofonoak, haizearen interferentziak saihesteko, espuma batekin estaltzea konmenigarria izango litzateke. Sentsoreak ez bustitzeko ere beste neurri bat hartu genuen, alboetako metakrilatoak zentimetro erdi bat luzatu genituen tantak azpian kokatuta dauden sentsoreak ez bustitzeko.
 # PLANO/PLANOA
 ## Esquema eléctrico/Eskema elektrikoa
-En este apartado  se  va describir la electrónica  que forma los módulos del shield SIM 808 y LoRa.  Se puede ver el conexionado entre los sensores y el microcontrolador.
+En este apartado  se  va describir la electrónica  que forma los módulos del shield SIM 808 y LoRa.  Se puede ver el conexionado entre los sensores, al microcontrolador y la fuente de alimentación.
 
-Atal honetan shield SIM 808 eta LoRa moduluak osatzen dituen elektronika deskribatuko da. Sentsoreen eta mikrokontrolagailuaren arteko konexioa ikus daiteke.
+Atal honetan shield SIM 808 eta LoRa moduluak osatzen dituen elektronika deskribatuko da. Sentsore eta mikrokontrolagailuaren arteko konexioa, baita elikatze iturriarekiaren konexioak ikus daiteke.
 
 ### Dispositivo SIM 808
 ![esq elec sim808](https://user-images.githubusercontent.com/63067642/81282965-33e10f80-905c-11ea-9220-58bb934bc6f5.PNG)
