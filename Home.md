@@ -350,9 +350,9 @@ Gasaren sentsoreak bi metodoren bidez egokitu ziren. Alde batetik, gailua automo
 Panel fotovoltaikoak lau Watt erdiko erresistentziekin eta multimetroarekin egin ziren neuketak sortzen zuen energia kalkulatzeko. Jarraian DC-DC bihurgailuak doitu ziren, panelak hornidura hornitzaileekin ordezkatuz.
 ## 5.1 Diseño de la PCB/PCB.aren diseinua
 
-Se ha utilizando PROTEUS para la simulación del circuito, teniendo en cuenta el ancho de las pistas y el pinout de los módulos para su correcto funcionamiento. 
+Se ha utilizando PROTEUS para la simulación del circuito para el dispositivo SIM 808 y LoRa, teniendo en cuenta el ancho de las pistas y el pinout de los módulos para su correcto funcionamiento. 
 
-Proteus erabili da zirkuitua simulatzeko, kontuan hartuta pisten zabalera eta moduluen pin-out-a, behar bezala funtziona dezaten. 
+Proteus erabili da zirkuitua simulatzeko,bai SIM 808 eta LORa dispositiboetan, kontuan hartuta pisten zabalera eta moduluen pin-out-a, behar bezala funtziona dezaten. 
 
 La PCB se ha diseñado para conectar y sujetar los sensores, para mantener su robustez y la información recibida vaya al microcontrolador.
 Con la máquina Board-Master LPKF ProtoMat S62 se ha llevado a cabo el ruteado de la PCB. 
