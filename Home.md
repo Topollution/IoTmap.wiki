@@ -373,6 +373,11 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 
 ### Dispositivo LoRa
 ![esq elec  LoRa](https://user-images.githubusercontent.com/63067642/81283075-5c690980-905c-11ea-81a7-deef4c5fb568.PNG)
+![lora circuito](https://user-images.githubusercontent.com/63067642/81330105-e71f2800-909f-11ea-9121-7936376a6f44.png)
+
+Los sensores son alimentados a 5V, linea roja, masa linea negra y la información de cada uno: CO linea azul al pin de LoRa A1, CO2 linea verde al pin  A2 , el sensor de audio linea morada al pin A3 y el GPS linea azul oscuro al pin A4.
+
+Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza masa izanik.  Co marra urdina LoRaren A1 pinean, CO2 marra berdea A2 pinean, audio-marra morea A3  pinean eta GPSa A4ean kokatuta daude.
 
 
 
