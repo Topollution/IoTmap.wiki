@@ -354,6 +354,8 @@ Se ha utilizando PROTEUS para la simulación del circuito para el dispositivo SI
 
 Proteus erabili da zirkuitua simulatzeko,bai SIM 808 eta LORa dispositiboetan, kontuan hartuta pisten zabalera eta moduluen pin-out-a, behar bezala funtziona dezaten. 
 
+![prote sim808](https://user-images.githubusercontent.com/63067642/81333393-d91fd600-90a4-11ea-881a-61a3e817d5d9.PNG)
+
 La PCB se ha diseñado para conectar y sujetar los sensores, para mantener su robustez y la información recibida vaya al microcontrolador.
 Con la máquina Board-Master LPKF ProtoMat S62 se ha llevado a cabo el ruteado de la PCB. 
 Con el programa circuit cam se ha  creado el archivo para posteriormente realizar el correcto ruteo de la PCB. 
