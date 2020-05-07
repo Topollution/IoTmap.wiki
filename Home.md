@@ -1,4 +1,6 @@
-                                        # ToPollution
+                                     _____________** ToPollution**_____________
+![DSC01335](https://user-images.githubusercontent.com/63067642/81278917-a64ef100-9056-11ea-9917-cedaa06c1269.JPG)
+
 
 # 1.INTRODUCCIÓN/SARRERA
 Este proyecto consisten en realizar mediciones constantemente de los niveles de ruido y contaminación del aire de diferentes zonas urbanas. Asimismo estos datos serán gestionados y parametrizados en una Web que se ha creado explícitamente para ello y que nos reportará una visión gráfica del estado de contaminación en la ciudad. Esto permitirá mantener informada a la sociedad en general de la contaminación existente la ubicación del dispositivo. 
