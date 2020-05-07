@@ -25,25 +25,39 @@ La idea consiste (tal como se puede observar en la figura adjunta), en módulos 
 Ideia nagusia da modulu edo gailuak edozein tokitan kokatu daitekeela. Informazioa lortzen dute eta berehala bidaltzen dute hodeira, eta hortik datuak webgunean ikusi ahal izango dira.
 
 ![](https://user-images.githubusercontent.com/63067642/80195894-d8a32c00-861c-11ea-9793-5da90e421ee2.png)
-##3.1. Funcionamiento/Funtzionamendua
+## 3.1. Funcionamiento/Funtzionamendua
 La plataforma IoT va a ser capaz de gestionar todos los dispositivos hardware para la obtención de los datos. Cada dispositivo IoT va a transmitir los datos de naturaleza diferente mediante un protocolo determinado. Un punto muy importante es que la plataforma será capaz de normalizar y procesar toda esa información para que el usuario lo pueda interpretar en la web.
 
+IoT plataforma gai izango da datuak lortzeko hardware gailu guztiak kudeatzeko. IoT gailu bakoitzak izaera desberdineko datuak transmitituko ditu protokolo jakin baten bidez. Oso garrantzitsua da plataforma gai izango dela informazio hori guztia prozesatzeko eta egokitzeko , erabiltzaileak webgunean interpretatu ahal izan dezan.
 
-#### 3.2.SIM 808
+#### 3.1.1.SIM 808
 Este módulo está  preparado para colocarlo en diferentes puntos, como farolas, etc, y de esta manera puede detectar los niveles de CO, CO2 y la contaminación acústica que hay en el punto de la ciudad donde esté colocado. Gracias al GPS integrado que tiene el shield SIM 808 se puede comprobar la ubicación del módulo. 
 Los datos recogidos por los sensores son gestionados mediante Arduino, el cual los calibra y ordena para su posterior envío a la nube. El shield (tarjeta de expansión) SIM 808 es el encargado de conectarse a internet mediante GPRS y envía los datos a la nube. 
 
 La principal ventaja respecto a los módulos LoRa es que puede instalarse en aquellos puntos donde no hay cobertura o LoRa y sí se dispone de cobertura telefónica del tipo GPRS. La desventaja es que se necesita de contrato telefónico y de tarjeta SIM.
-#### 3.3.LoRa
+
+Modulu hau hainbat puntutan jartzeko prestatuta dago, hala nola faroletan eta hainbat puntutan kokatu daiteke. Gailua kokatuta dagoen hiriko puntuan dauden Co, CO2 mailak eta kutsadura akustikoa jaso eta aztertu ditzake. Shield SIM 808k duen GPS integratuari esker, moduluaren kokapena egiazta daiteke.
+Sentsoreek bildutako datuak Arduinok kudeatzen ditu, eta Arduinok kalibratu eta ordenatu egiten ditu, ondoren hodeira bidaltzeko. Shield-a (hedapen txartela) SIM 808 da GPRS bidez Internetera konektatzen da eta datuak hodeira bidaltzen ditu.
+LoRa moduluekiko abantaila nagusia da estaldurarik (kobertura) edo LoRarik ez dagoen puntuetan instalatu daitekeela eta GPRS motako telefono-estaldura (kobertura) dagoela. Desabantaila da telefono-kontratua eta SIM txartela behar dela.
+
+
+#### 3.1.2.LoRa
 LoRa es una tecnología de transmisión inalámbrica, que permite comunicar datos a muy larga distancia y con bajo consumo de energía (~100mW). 
 Esta tecnología  permite tener más de un receptor de datos, cada uno de ellos con sus sensores como en el módulo  anteriormente citado SIM 808. Los datos captados por cada módulo es enviado a un único gateway. La transmisión  de la información entre el módulo de detectores y receptor gateway es mediante la  tecnología LoRa. El gateway se conecta mediante wifi para enviar los datos de contaminación a la nube.
 La ventaja respecto al Módulo SIM808 es que no necesita de comunicación. mediante tarjeta SIM por cada detector.
 
+Lora, haririk gabeko transmisio-teknologia bat da, datuak oso distantzia luzera eta energia-kontsumo txikiarekin komunikatzeko aukera ematen duena (~ 100mW).
+Teknologia horrek datu-hartzaile bat baino gehiago izatea ahalbidetzen du. Horietako bakoitzak bere sentsoreak dituela, lehengo atalean aipatutako SIM 808 moduluan bezala. Modulu bakoitzean jasotako datuak gateway bakarrera bidaltzen dira. Sentsoreak dituen moduluaren eta gateway hartzailearen arteko informazioaren transmisioa LoRa teknologiaren bidez egiten da. Gateway wifi bidez konektatzen da, kutsaduraren datuak hodeira bidaltzeko.
+SIM808 moduluarekiko abantaila da ez duela komunikaziorik behar dispositibo bakoitzeko SIM txartelaren bidez lortzen baitu konexioa odeiarenkin.
 
 
-### 3.4.Esquema por bloques
- ### 3.4.1.Dispositivo SIM 808
+
+
+## 3.2.Esquema por bloques
+ ### 3.2.1.Dispositivo SIM 808
 En la imagen se detalla los bloques del dispositivo SIM 808: Fuente de alimentación , sensores, microcontrolador Arduino Uno y la shield SIM 808 con la antena GPS integrada.
+
+Irudian gailuaren blokeak zehazten dira. Elikatze-iturria, sentsoreak , mikrokontrolagailua eta sim 808a bere GPS antenarekin
 
 ![](https://user-images.githubusercontent.com/63067642/80198392-4c930380-8620-11ea-811a-cc318b8a9ee8.png)
 
@@ -56,8 +70,19 @@ FUENTE DE ALIMENTACIÓN (verde):
  cargar.
  Bateria litio (naranja): Batería de litio de 1750mah. Esta es la encargada de alimentar todo el circuito.
  Bateria (morado): Esta batería de 3,3V alimenta la shield SIM 808.
- ## 3.4.2.Dispositivo LoRa
+
+SIM808 mikrokontrolagailua (gorria): shield honetan arduinoa eta SIM 808 daude. Azken honek GPSa eta GPRS konexioa integratzen ditu
+PCB (urdina): zirkuitu desberdinak ditu. Tentsio-zatitzailea dago, arduinoak bateriaren kalkulua egin dezan, eta, bestetik, poluzioaren informazioa hautematen duten sentsoreak elikatzeko dagoena.
+Elikadura-iturria (berdea): hauetan banatzen da.
+Step-down (beltza): eguzki plakaren tentsioa erregulatzen du, bateria kargatzeko eta bateria beteta dagoenean, kargatzeari uzten dio.
+Bateria litioa (laranja): litiozko bateria (1750 mAh). Hau zirkuitu osoa elikatzeaz arduratzen da.
+Bateria (morea): 3,3V-ko bateria honek, SIM 808 shield elikatzen du.
+
+ ### 3.2.2.Dispositivo LoRa
 En la imagen se detalla los bloques funcionales del dispositivo LoRa: Fuente de alimentación , sensores, dispositivo Lora,  LoRa Gateway y GPS.
+
+Irudian gailuaren blokeak zehazten dira. Elikatze-iturria, sentsoreak , LoRa dispositiboa, gateway LoRa eta  GPS.a.
+
 
 ![](https://user-images.githubusercontent.com/63067642/81154182-f4df8b00-8f83-11ea-9cab-ac7b86593fb3.PNG)
 
@@ -80,21 +105,21 @@ GPS sentsorea
 Naranja: 
 Neurketak (sentsore multzoa) 
 
-# 3.5.PARTES/ATALAK
+## 3.2.PARTES/ATALAK
 
-### 3.5.1.** Dispositivo SIM 808**
+ ### 3.2.1.** Dispositivo SIM 808**
  
-3.5.1.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+3.2.1.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
 
 Al ser autosuficiente no necesita enchufarse mediante cableado a nada, obtiene su potencia desde una placa fotovoltaica de una batería para acumular la energía y una fuente de alimentación conmutada para tramitar la potencia.
 
-Autosufizientea denez, ez du ezertarako kableen bidez entxufatu beharrik. Bere potentzia plaka fotovoltaiko batetik lortzen du eta bateria batean jasotzen du. Energia metatzeko eta elikadura iturri kommutatu batetik potentzia izapidetzeko.
+Ez du kanpoko energia iturririk behar beraz autosufizientea da enegiari dagokionez. Hau plaka fotoboltaikoetatik lortzen duen energiaren bidez elikatzen da. Bateria bat kargatzen joaten da energia metatzen duena elikadura iturri konmutatu baten bidez. 
 
 * PLACA SOLAR RS-15: Potencia max:15W. Corriente Max : 834mA. Voltaje Max: 18V.
 * LM2596 DC-DC step-down: DC-DC 7V 35V Step-down ajustable. CC/CV módulo de fuente de alimentación.
 * BATERÍA DE LITIO Rhino 1750:  2C,7.4V. Almacena la energía de la placa solar, para alimentar el módulo.
 
-#### 3.5.1.2.MICROCONTROLADOR/MIKROKONTROLAGAILUA ARDUINO UNO
+#### 3.2.1.2.MICROCONTROLADOR/MIKROKONTROLAGAILUA ARDUINO UNO
 
 CARACTERÍSTICAS/EZAUGARRIAK
 
@@ -121,7 +146,28 @@ voltaje de 7-12V.
 
 6. Terminales de alimentación 5V para
 dispositivos externos.
-7. Leds indicadores de transmisión de datos
+7. Leds indicadores de transmisión de datos.
+
+Sentsoreen informazioa kudeatzeaz arduratzen da  mikrokontroladorea . Mikrokontrolagailuaren zati garrantzitsuenen artean honako hauek daude:
+• ATmega328 prozesadore programagarri bat, unitate logiko aritmetiko (alu) bat eta eragiketak gauzatzeko beharrezko erregistroak dituena, eta errendimendu handiko jarraibide-multzo txiki eta optimizatu bati eusten diona.
+• Fash memoria, erabiltzailearen programak biltegiratzeko.
+• Erabiltzailearen datuetarako RAM memoria.
+• Datu iraunkorretarako ROM memoria.
+• Sarrera/irteera digitalak: 14 (horietatik 6 PWM irteerak dira).
+• Sarrera-portu analogikoak: 6.
+• Barne-tenporizadoreak.
+• Komunikazio seriala, I2C eta SPI.
+• Kontsumo txikiko egoera.
+Mikrokontrolatzaileak sinkronismoan egiten ditu eragiketak clock edo erloju seinale bitar batekin, 16 MHz-ko abiaduran, kuartzozko kristal bat ematen diona.
+Arduino plakak hainbat osagai ditu txartel autonomo eta guztiz funtzional bihurtzeko, hala nola:
+1. USB portua.
+2. Sarrera/irteerako terminal digitalak
+3. Seinale analogikoak sartzeko terminalak.
+4. Berriro hasteko RESET botoia.
+5. Jack elikadura-konektorea eta erregulagailua 7-12V-ko tentsioa.
+6. 5Veko elikadura-terminalak kanpoko gailuentzako.
+7. EDLak, datu-transmisioaren adierazleak
+
 
 INTERFACES DE COMUNICACIÓN / Komunikazio-interfazeak
 
@@ -133,26 +179,39 @@ Cuenta con las terminales de energía de 5 V, lo que posibilita la alimentación
 
 ![](https://user-images.githubusercontent.com/63067642/81156336-235e6580-8f86-11ea-9fe9-00cbc32727f7.PNG)
 
-#### 3.5.1.2.SIM 808 (Shield)
+USB portuak B edo mikro B motako konektore estandar bat du, datuak bi noranzkoetan serialki transmititzeko.
+Plaka konpilatutako programa transferitzeko konputagailu batera konektatzea ahalbidetzen du, bere programazioa errazten duena.
+5 V-ko energia terminalak ditu, USB portuaren bidez plakatik aparte elikatzea ahalbidetzen duena, eta, beraz, ez da beste elikadura iturririk behar.
+
+
+#### 3.2.1.3.SIM 808 (Shield)
 
 CARACTERÍSTICAS/EZAUGARRIAK
 
 Este módulo está  preparado para detectar los niveles de CO, CO2 y la contaminación acústica que hay en el punto donde esté colocado. Gracias al GPS integrado que tiene el shield SIM 808 se puede comprobar la ubicación del módulo.
   El módulo SIM808 es un módulo GSM / GPRS cuatribanda completo que combina la tecnología GPS para la navegación por satélite. El diseño compacto que integra GPRS y GPS en un paquete SMT ahorrará significativamente tiempo y costos para que los clientes desarrollen aplicaciones habilitadas para GPS. Con una interfaz estándar de la industria y función GPS, permite rastrear activos variables en cualquier ubicación y en cualquier momento con cobertura de señal.
 
+Modulu hau prestatuta dago kokatuta dagoen puntuan dauden Co, CO2 mailak eta kutsadura akustikoa detektatzeko. Shield SIM 808k duen GPS integratuari esker, moduluaren kokapena egiazta daiteke.
+SIM808 modulua GSM/GPRS lau aldeko modulu oso bat da, satelite bidezko nabigaziorako GPS teknologia konbinatzen duena. GPRS eta GPS SMT pakete batean txertatzen dituen diseinu trinkoak denbora eta kostu handiak aurreztuko ditu bezeroek GPSrako gaitutako aplikazioak gara ditzaten. GPS funtzio eta industriaren interfaze estandar batekin, aktibo aldakorrak edozein kokapenetan eta edozein unetan seinale-estaldurarekin arakatzea ahalbidetzen du.
+
+
 INTERFACES DE COMUNICACIÓN / Komunikazio-interfazeak
 
 Los datos recogidos por los sensores son gestionados mediante Arduino, el cual los calibra y ordena para su posterior envío a la nube. El shield (tarjeta de expansión) SIM 808 es el encargado de conectarse a internet mediante GPRS y envía los datos a la nube. Para esto es necesario una tarjeta telefónica (SIM).
 
+
 ![](https://user-images.githubusercontent.com/63067642/81161310-ac2bd000-8f8b-11ea-879c-f9726c009247.PNG)
 
-#### 3.5.2.** Dispositivo LoRa**
+Sentsoreek bildutako datuak Arduinok kudeatzen ditu, eta Arduinok kalibratu eta ordenatu egiten ditu, ondoren hodeira bidaltzeko. Shield-a (hedapen txartela) SIM 808 da GPRS bidez Internetera konektatzeko arduraduna eta datuak hodeira bidaltzen ditu. Horretarako, telefono-txartel bat (SIM) behar da.
 
-3.5.2.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+### 3.2.2.** Dispositivo LoRa**
+
+3.2.2.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
 
 Al ser autosuficiente no necesita enchufarse mediante cableado a nada, obtiene su potencia desde una placa fotovoltaica de una batería para acumular la energía y dos fuentes de alimentación conmutadas para tramitar la potencia.
 
-Autosufizientea denez, ez du ezertarako kableen bidez entxufatu beharrik. Bere potentzia plaka fotovoltaiko batetik lortzen du eta bateria batean jasotzen du, energia metatzeko eta elikadura iturri kommutatu batetik potentzia izapidetzeko.
+
+Ez du kanpoko energia iturririk behar beraz autosufizientea da enegiari dagokionez. Hau plaka fotoboltaikoetatik lortzen duen energiaren bidez elikatzen da. Bateria bat kargatzen joaten da energia metatzen duena elikadura iturri konmutatu baten bidez. 
 
 * Panel fotovoltaico/Eguzki indar plaka:
 Con una potencia máxima de 5W a 17V, su objetivo principal es capturar energía solar para acumularla en una batería.
@@ -167,14 +226,18 @@ Panelak hartzen duen potentzia hori ezin da  zuzenean erabili  bateria kargatzek
 * Batería/Bateria:
 Se utiliza una batería de tipo LiPo con una capacidad 2150mAh. Por esto son tan importantes las fuentes conmutadas, por la fragilidad de este tipo de baterías.
 
-2150 ma-ko edukiera duen LiPo motako bateria bat erabiltzen da. Horregatik iturri kommutatuak hain garrantzitsuak dira, bateria mota honen hauskortasuna oso handia dutelako.
+2150 ma-ko edukiera duen LiPo motako bateria bat erabiltzen da. Horregatik iturri kommutatuak hain garrantzitsuak dira, bateria mota honen hauskortasuna oso handia delako.
 
-#### 3.5.2.2.CONTROLADOR LORA/ LoRa KONTROLADOREA
+#### 3.2.2.2.CONTROLADOR LORA/ LoRa KONTROLADOREA
 
 El controlador que utiliza este módulo es una placa esp-32 firebeetle con el objetivo de controlar todas las partes del módulo, por un lado capta los valores  de CO, CO2, dB (decibeles) y GPS, por otro calcula todas las mediciones para extraer el valor concreto.
 Además esta placa cuenta con wifi integrado por lo que permite conectarse a la nube de forma inalámbrica.
 
-#### 3.5.2.3.LORA SHIELD
+Modulu honek erabiltzen duen kontrolatzailea esp-32 firebeetle plaka bat da, moduluaren zati guztiak kontrolatzeko helburuarekin; alde batetik, Co, CO2, dB (dezileak) eta GPS balioak atzematen ditu, eta, bestetik, neurketa guztiak kalkulatzen ditu balio zehatza ateratzeko.
+Gainera, plaka honek wifi integratua du eta beraz, hodeiarekin haririk gabe konektatu ahalbidetzen du (hori bai wifi konexioa behar du, ez SIM 808 bezela berak bakarrik egin dezakela konexioa).
+
+
+#### 3.2.2.3.LORA SHIELD
 
 Es una segunda placa muy similar al controlador que se encaja sobre el. Este shield otorga tecnología LoRa (Long Range) de radiofrecuencia de muy bajo consumo, por lo que el módulo utiliza esta tecnología para comunicarse. 
 
@@ -188,6 +251,7 @@ CARACTERÍSTICAS/EZAUGARRIAK
 -Basado en modulación “chirp“.
 -Bajo Consumo (hasta 10 años con una batería*).
 
+
 INTERFACES DE COMUNICACIÓN/KOMUNIKAZIO-INTERFAZEA
 
 -Largo alcance hasta 10 km.
@@ -197,42 +261,63 @@ INTERFACES DE COMUNICACIÓN/KOMUNIKAZIO-INTERFAZEA
 
 Mediante este módulo LoRa, se obtiene la información y es enviada a otro modulo igual que hace la función de gateway el cual lo sube a la web.
 
-#### 3.5.2.4.LoRa RECEPTOR
+Lan maiztasuna: 868 Mhz Europan, 915 Mhz Amerikan eta 433 Mhz Asian.
+LoRa modulu honen bidez, informazioa lortzen da eta beste modulu batera bidaltzen da. Gateway funtzioa egiten duen. Hau da, web gunera igotzen du.
+
+
+#### 3.2.2.4.LoRa RECEPTOR
 
 Esta tecnología requiere de otro dispositivo del mismo tipo al mencionado, requiere un receptor, se utiliza otro controlador con shield para recibir esos datos, una vez los reciba desde una distancia máxima de 10 km esta placa con conectividad wifi lo subirá a la nube.
+
+Teknologia horrek, mota bereko beste gailu bat behar du. Kontrolagailu bat erabiltzen da datu horiek jasotzeko, eta gehienez ere 10 km-ko distantziatik jasotzen dituenean. Wifi konektagarritasuna duen plaka horrek hodeira igoko du.
 
 
 # 4.MEDICIONES/NEURKETAK
 
 Los dos  módulos, tanto SIM 808 como LoRa, constan de una serie de sensores para medir distintos valores, dos de los sensores son de gases, CO y CO2 luego hay un sonómetro para medir el ruido y por último un módulo GPS para conocer la localización exacta.
 
-#### 4.1.SONOMETRO/SONOMETROA
+Bi moduluek, SIM 808k eta LoRak, hainbat balio neurtzeko sentsoreak dituzte, bi sentsore gasenak dira, Co eta CO2, gero sonometro bat dago zarata neurtzeko eta azkenik GPS modulu bat kokapen zehatza ezagutzeko.
+
+### 4.1.SONOMETRO/SONOMETROA
 
 Se trata de el sensor de contaminación acústica, utilizamos el sensor max-9814, para obtener su valor en dB (decibeles, unidad estandarizada) se hacen 10 mediciones del sensor, luego se separan las señales alternas y directas (porque el micrófono trabaja con un offset), se rectifican las alternas y finalmente se hace una media de todas y multiplica por un dígito para enviarlo como dB.
+
+Kutsadura akustikoaren sentsorea max-9814 deitzen da, haren balioa dB-n lortzeko (dezibelak, unitate estandarizatua da) sentsorearen 10 neurketa egiten ditu, gero seinale alternatiboak eta zuzenak bereizten dira (mikrofonoak offset batekin lan egiten duelako), txandakako seinaleak zuzentzen dira eta gero guztien batezbestekoa egiten da. Amaitzeko datuari biderketa bat egiten zaio datu hau dBtan bidaltzeko.
 
 Caracteristicas /Ezaugarriak
 
 Este sensor de sonido incluye un micrófono electret de 20 a 20Khz, para la amplificación utiliza un MAX 9814 que cuenta con una importante reducción de ruido.
 
 ![Captura MICRO](https://user-images.githubusercontent.com/63067642/81166480-f913a480-8f93-11ea-8c44-29e8e415499a.PNG)
+
+Soinu-sentsore horrek mikrofono electret bat du 20 hz-tik 20Khz-ra bitarteko soinuak detektatzen dituena,  anplifikaziorako Max 9814 bat erabiltzen du, zarata asko murrizten duena.
+
 #### 4.1.1.CALIBRACIÓN/KALIBRAZIOA
 ![sensor](https://user-images.githubusercontent.com/63067642/81166755-527bd380-8f94-11ea-8393-4084b183ac5f.png)
 ![senso 2](https://user-images.githubusercontent.com/63067642/81166762-560f5a80-8f94-11ea-9714-12eb1b647ae9.png)
 
-#### 4.2.GASES/GASAK
+### 4.2.GASES/GASAK
 
 Para medir dos distintos gases se han utilizado dos distintos sensores, el CO se mide mediante el sensor MQ-135 y el CO2 mediante el MG-811, y pese a ser distintos en cuanto a la familia y a cómo medirlos el funcionamiento es exactamente el mismo. Ambos sensores consisten en una resistencia electro-química que reacciona al entrar en contacto con otros gases y hacen que el valor de la resistencia cambie. Para que esto sea posible deben estar funcionando a una temperatura óptima, por lo que tienen una segunda resistencia interna para calentar los módulos. Y para hacer mediciones estables tienen que estar constantemente encendidas. Para captar el valor se realizan varias mediciones seguidas, se hace una media y se mapean para enviarlo en la unidad deseada, partículas por millón (PPM).
+
+Bi gas ezberdin neurtzeko bi sentsore ezberdin erabili dira, CO-a, MQ-135 sentsorearen bidez eta CO2-a MG-811 sentsorearen bidez. Bi sentsore erabili arren, funtzionamendua berdina da. Bi sentsore horiek erresistentzia elektrokimiko bat dute, eta beste gas batzuekin kontaktuan jartzean, erreakzionatzen dute eta erresistentziaren balioa aldatzen da. Hori posible izan dadin, tenperatura egoki batean funtzionatu behar dute, honetarako,  barne-erresistentzia bat dute moduluak berotzeko. Neurketa egonkorrak egiteko, etengabe piztuta egon behar dute. Balioa atzemateko hainbat neurketa egiten dira jarraian, batez besteko bat egiten da eta eskalan jartzen dira nahi den unitatean bidaltzeko, ohiko unitatea patikula milioikoi da (ppm).
 
 Características/Ezaugarriak
 
 * MQ-135: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO.
 ![Captura gas](https://user-images.githubusercontent.com/63067642/81169010-60335800-8f98-11ea-992c-2ca0c8cf6e30.PNG)
 
+MQ135: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabiltzen dena. Ezaugarriak ikusita, egokia da CO-a detektatzeko.
+
 * MG-811: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO2.
 ![Captura gas2](https://user-images.githubusercontent.com/63067642/81169120-97096e00-8f98-11ea-9cc3-e2d593dbdcc6.PNG)
 
+MG811: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabiltzen dena. Ezaugarriak ikusita, egokia da CO2 detektatzeko.
+
 #### 4.2.1.CALIBRACIÓN/KALIBRAZIOA
 Estos módulos están formados por una resistencia electroquímica la cual necesita calentarse para alcanzar su temperatura óptima de trabajo. El tiempo estimado es de 24-48H.
+
+Modulu horiek erresistentzia elektrokimiko batez osatuta daude, eta berotu egin behar dira laneko tenperatura optimoa lortzeko. Neurketak egiteko 24-48 ordu berotzen egon behar dira.
 
 ![Captura ERRE GAS](https://user-images.githubusercontent.com/63067642/81169771-b48b0780-8f99-11ea-8299-819bd1e334d7.PNG)
 
