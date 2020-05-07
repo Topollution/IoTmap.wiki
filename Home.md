@@ -373,6 +373,7 @@ Board-Master LPKF ProtoMat S62-ren bidez egin da plakaren muntaia, eta Circuit-C
 ![circuit cam](https://user-images.githubusercontent.com/63067642/81332514-7a0d9180-90a3-11ea-970e-38ccb32700f5.PNG)
 
 ## 5.2.Puesta a punto/Martxan jartzea
+![sensores](https://user-images.githubusercontent.com/63067642/81334789-e1791080-90a6-11ea-9238-b8dceb65955d.PNG)
 
 
 
