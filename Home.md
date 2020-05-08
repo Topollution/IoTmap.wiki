@@ -239,6 +239,8 @@ Además esta placa cuenta con wifi integrado por lo que permite conectarse a la 
 Modulu honek erabiltzen duen kontrolatzailea esp-32 firebeetle plaka bat da, moduluaren zati guztiak kontrolatzeko helburuarekin; alde batetik, Co, CO2, dB (dezileak) eta GPS balioak atzematen ditu, eta, bestetik, neurketa guztiak kalkulatzen ditu balio zehatza ateratzeko.
 Gainera, plaka honek wifi integratua du eta beraz, hodeiarekin haririk gabe konektatu ahalbidetzen du (hori bai wifi konexioa behar du, ez SIM 808 bezela berak bakarrik egin dezakela konexioa).
 
+![lora ranger](https://user-images.githubusercontent.com/63067642/81373871-0d73b080-90fe-11ea-8f74-127a515dc0a1.PNG)
+
 
 #### 3.2.2.3.LORA SHIELD
 
