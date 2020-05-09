@@ -310,11 +310,13 @@ Bi gas ezberdin neurtzeko bi sentsore ezberdin erabili dira, CO-a, MQ-135 sentso
 Características/Ezaugarriak
 
 * MQ-135: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO.
+
 ![Captura gas](https://user-images.githubusercontent.com/63067642/81169010-60335800-8f98-11ea-992c-2ca0c8cf6e30.PNG)
 
 MQ135: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabiltzen dena. Ezaugarriak ikusita, egokia da CO-a detektatzeko.
 
 * MG-811: Es un sensor de gases peligrosos utilizado para el control de la calidad del aire y es adecuado para la detección de CO2.
+
 ![Captura gas2](https://user-images.githubusercontent.com/63067642/81169120-97096e00-8f98-11ea-9cc3-e2d593dbdcc6.PNG)
 
 MG811: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabiltzen dena. Ezaugarriak ikusita, egokia da CO2 detektatzeko.
