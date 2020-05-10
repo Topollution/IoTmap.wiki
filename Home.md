@@ -426,6 +426,9 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 ![placas](https://user-images.githubusercontent.com/63067642/81505472-ad446080-92ef-11ea-9c28-dd1d142e3406.PNG)
 [Placas fotovoltaicas Datasheet](https://autosolar.es/pdf/Panel-solar-Atersa-5W-10W-20W-12V.pdf)
 
+![lista step](https://user-images.githubusercontent.com/63067642/81505691-68b9c480-92f1-11ea-92d3-739a78f74794.PNG)
+[Step-down Datasheet](http://www.ti.com/lit/ds/symlink/lm2596.pdf?&ts=1589129893609)
+
 
 
 # PLANO/PLANOA
