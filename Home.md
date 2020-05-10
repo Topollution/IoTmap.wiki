@@ -400,6 +400,9 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 # 8.ANEXO/ERANTSIA
 ## 8.1.LISTADO DE MATERIALES/MATERIALAREN ZERRENDA
 
+![lista sim](https://user-images.githubusercontent.com/63067642/81496961-aac81380-92bb-11ea-80e8-2005efad01cc.PNG)
+[Arduino Datasheet](https://www.mouser.com/pdfdocs/gravitech_atmega328_datasheet.pdf)
+
 
 
 # PLANO/PLANOA
