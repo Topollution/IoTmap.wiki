@@ -400,6 +400,8 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 # 8.ANEXO/ERANTSIA
 ## 8.1.LISTADO DE MATERIALES/MATERIALAREN ZERRENDA
 
+![lestado de material iot](https://user-images.githubusercontent.com/63067642/81496722-fb3e7180-92b9-11ea-9bfb-a7047579c6e9.PNG) datasheet[Arduino Datasheet](https://www.mouser.com/pdfdocs/gravitech_atmega328_datasheet.pdf)
+
 # PLANO/PLANOA
 ## Esquema eléctrico/Eskema elektrikoa
 En este apartado  se  va describir la electrónica  que forma los módulos del shield SIM 808 y LoRa.  Se puede ver el conexionado entre los sensores, al microcontrolador y la fuente de alimentación.
