@@ -416,6 +416,9 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 ![lista audio](https://user-images.githubusercontent.com/63067642/81504640-bb43b280-92ea-11ea-8a12-0cc8bee3e85b.PNG)
 [Audio Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX9814.pdf)
 
+![lista co](https://user-images.githubusercontent.com/63067642/81504722-34430a00-92eb-11ea-86ac-50124dc163a1.PNG)
+[CO Datasheet](https://www.olimex.com/Products/Components/Sensors/Gas/SNS-MQ135/resources/SNS-MQ135.pdf)
+
 
 
 
