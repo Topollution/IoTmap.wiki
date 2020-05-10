@@ -419,8 +419,10 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 ![lista co](https://user-images.githubusercontent.com/63067642/81504722-34430a00-92eb-11ea-86ac-50124dc163a1.PNG)
 [CO Datasheet](https://www.olimex.com/Products/Components/Sensors/Gas/SNS-MQ135/resources/SNS-MQ135.pdf)
 
+![lista co2](https://user-images.githubusercontent.com/63067642/81504790-88e68500-92eb-11ea-9900-a67f9ac4eea9.PNG)
+[CO2 Datasheet](https://cdn.instructables.com/ORIG/FGM/YEQF/GAPV32J2/FGMYEQFGAPV32J2.pdf)
 
-
+#### 8.1.3.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
 
 
 
