@@ -399,9 +399,13 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 
 # 8.ANEXO/ERANTSIA
 ## 8.1.LISTADO DE MATERIALES/MATERIALAREN ZERRENDA
-
-![lista sim](https://user-images.githubusercontent.com/63067642/81496961-aac81380-92bb-11ea-80e8-2005efad01cc.PNG)
+![lista arduino](https://user-images.githubusercontent.com/63067642/81497044-35107780-92bc-11ea-82fe-989385e04dd1.PNG)
 [Arduino Datasheet](https://www.mouser.com/pdfdocs/gravitech_atmega328_datasheet.pdf)
+
+
+![lista sim](https://user-images.githubusercontent.com/63067642/81496961-aac81380-92bb-11ea-80e8-2005efad01cc.PNG)[SIM 808 Datasheet](https://www.robotshop.com/media/files/pdf/sim808-gps-module-datasheet.pdf)
+
+
 
 
 
