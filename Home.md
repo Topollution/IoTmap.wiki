@@ -429,6 +429,9 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 ![lista step](https://user-images.githubusercontent.com/63067642/81505691-68b9c480-92f1-11ea-92d3-739a78f74794.PNG)
 [Step-down Datasheet](http://www.ti.com/lit/ds/symlink/lm2596.pdf?&ts=1589129893609)
 
+![lista litio](https://user-images.githubusercontent.com/63067642/81505693-6c4d4b80-92f1-11ea-8d67-efa62c8b3f84.PNG)
+[Características/Ezaugarriak](https://hobbyking.com/es_es/rhino-1750mah-2s1p-25c-lipoly-pack.html)
+
 
 
 # PLANO/PLANOA
