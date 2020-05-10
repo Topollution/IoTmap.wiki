@@ -413,6 +413,9 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 
 #### 8.1.2.SENSORES/SENTSOREAK
 
+![lista audio](https://user-images.githubusercontent.com/63067642/81504640-bb43b280-92ea-11ea-8a12-0cc8bee3e85b.PNG)
+[Audio Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX9814.pdf)
+
 
 
 
