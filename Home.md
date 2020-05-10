@@ -423,6 +423,8 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 [CO2 Datasheet](https://cdn.instructables.com/ORIG/FGM/YEQF/GAPV32J2/FGMYEQFGAPV32J2.pdf)
 
 #### 8.1.3.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+![placas](https://user-images.githubusercontent.com/63067642/81505472-ad446080-92ef-11ea-9c28-dd1d142e3406.PNG)
+[Placas fotovoltaicas Datasheet](https://autosolar.es/pdf/Panel-solar-Atersa-5W-10W-20W-12V.pdf)
 
 
 
