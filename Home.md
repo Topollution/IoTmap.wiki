@@ -396,6 +396,12 @@ Metakrilatozko kaxa egokia da moduluaren elektronika ikusarazteko, baina guztiz 
 Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al izateko. Horregatik, sentsoreak zulora egokitu dira. Mikrofonoak, haizearen interferentziak saihesteko, espuma batekin estaltzea konmenigarria izango litzateke. Sentsoreak ez bustitzeko ere beste neurri bat hartu genuen, alboetako metakrilatoak zentimetro erdi bat luzatu genituen tantak azpian kokatuta dauden sentsoreak ez bustitzeko.
 
 # 7.REFERENCIAS/ERREFERENTZIAK
+## 7.1.DISPOSITIVO SIM 808
+* Información y características de [Arduino/Arduinoaren](http://www.uajms.edu.bo/revistas/wp-content/uploads/2017/12/Art1-bit@bitdic2017.pdf) informazioa eta ezaugarriak.
+
+* Información y características de [SIM 808/SIM 808](https://www.openimpulse.com/blog/products-page/product-category/2-1-gsm-gps-sim808-module/) informazioa eta ezaugarriak.
+
+
 
 # 8.ANEXO/ERANTSIA
 ## 8.1.LISTADO DE MATERIALES/MATERIALAREN ZERRENDA
