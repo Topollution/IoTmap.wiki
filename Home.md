@@ -399,7 +399,7 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 
 # 8.ANEXO/ERANTSIA
 ## 8.1.LISTADO DE MATERIALES/MATERIALAREN ZERRENDA
-#### 8.1.1.IoT TECNOLOGIA/IoT TEKNOLOGIA
+### 8.1.1.IoT TECNOLOGIA/IoT TEKNOLOGIA
 
 ![lista arduino](https://user-images.githubusercontent.com/63067642/81497044-35107780-92bc-11ea-82fe-989385e04dd1.PNG)
 [Arduino Datasheet](https://www.mouser.com/pdfdocs/gravitech_atmega328_datasheet.pdf)
@@ -411,7 +411,7 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 ![lista lora](https://user-images.githubusercontent.com/63067642/81497133-d13a7e80-92bc-11ea-9fe4-289a99da6d58.PNG)
 [LoRa Datasheet](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-feather-m0-radio-with-lora-radio-module.pdf)
 
-#### 8.1.2.SENSORES/SENTSOREAK
+### 8.1.2.SENSORES/SENTSOREAK
 
 ![lista audio](https://user-images.githubusercontent.com/63067642/81504640-bb43b280-92ea-11ea-8a12-0cc8bee3e85b.PNG)
 [Audio Datasheet](https://datasheets.maximintegrated.com/en/ds/MAX9814.pdf)
@@ -422,7 +422,7 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 ![lista co2](https://user-images.githubusercontent.com/63067642/81504790-88e68500-92eb-11ea-9900-a67f9ac4eea9.PNG)
 [CO2 Datasheet](https://cdn.instructables.com/ORIG/FGM/YEQF/GAPV32J2/FGMYEQFGAPV32J2.pdf)
 
-#### 8.1.3.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+### 8.1.3.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
 ![placas](https://user-images.githubusercontent.com/63067642/81505472-ad446080-92ef-11ea-9c28-dd1d142e3406.PNG)
 [Placas fotovoltaicas Datasheet](https://autosolar.es/pdf/Panel-solar-Atersa-5W-10W-20W-12V.pdf)
 
