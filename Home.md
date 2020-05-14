@@ -476,6 +476,7 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 ![Sim arriba](https://user-images.githubusercontent.com/63067642/81965674-ac297100-9618-11ea-8390-b1a458467ed5.PNG)
 
 ### Dispositivo LoRa
+![Lora perspectiva](https://user-images.githubusercontent.com/63067642/81965930-0a565400-9619-11ea-8efd-f245451f9895.PNG)
 
 
 
