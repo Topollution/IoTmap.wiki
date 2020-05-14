@@ -473,6 +473,11 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 
 ![Sim costado](https://user-images.githubusercontent.com/63067642/81965666-a9c71700-9618-11ea-8207-e8d6a3f94ece.PNG)
 
+![Sim arriba](https://user-images.githubusercontent.com/63067642/81965674-ac297100-9618-11ea-8390-b1a458467ed5.PNG)
+
+### Dispositivo LoRa
+
+
 
 
 
