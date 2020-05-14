@@ -447,7 +447,9 @@ En este apartado  se  va describir la electrónica  que forma los módulos del s
 Atal honetan shield SIM 808 eta LoRa moduluak osatzen dituen elektronika deskribatuko da. Sentsore eta mikrokontrolagailuaren arteko konexioa, baita elikatze iturriarekiaren konexioak ikus daiteke.
 
 ### Dispositivo SIM 808
-![esq elec sim808](https://user-images.githubusercontent.com/63067642/81282965-33e10f80-905c-11ea-9220-58bb934bc6f5.PNG)
+
+![esquema electrico sim](https://user-images.githubusercontent.com/63067642/81963661-ada56a00-9615-11ea-899d-f3741def79be.PNG)
+
 
 
 ![jconexion electrica sim](https://user-images.githubusercontent.com/63067642/81472402-30828b00-91f8-11ea-8fe6-d7ecc1f1571d.png)
@@ -464,6 +466,10 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 Los sensores son alimentados a 5V, linea roja, masa linea negra y la información de cada uno: CO linea azul al pin de LoRa A1, CO2 linea verde al pin  A2 , el sensor de audio linea morada al pin A3 y el GPS linea azul oscuro al pin A4.
 
 Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza masa izanik.  Co marra urdina LoRaren A1 pinean, CO2 marra berdea A2 pinean, audio-marra morea A3  pinean eta GPSa A4ean kokatuta daude.
+
+## Esquema de los planos/Planoen eskema
+### Dispositivo SIM 808
+
 
 
 
