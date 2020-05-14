@@ -471,6 +471,7 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 ### Dispositivo SIM 808
 ![SIM perspektiba](https://user-images.githubusercontent.com/63067642/81965451-5b197d00-9618-11ea-8995-2922a616324c.PNG)
 
+![Sim costado](https://user-images.githubusercontent.com/63067642/81965666-a9c71700-9618-11ea-8207-e8d6a3f94ece.PNG)
 
 
 
