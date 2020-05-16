@@ -469,7 +469,10 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 
 ## Esquema de los planos/Planoen eskema
 ### Dispositivo SIM 808
-![SIM perspektiba](https://user-images.githubusercontent.com/63067642/81965451-5b197d00-9618-11ea-8995-2922a616324c.PNG)
+
+Perspectiva
+
+![arriba plano](https://user-images.githubusercontent.com/63067642/82117120-70a0bb00-976e-11ea-85ae-10418c3a03e6.png)
 
 ![Sim costado](https://user-images.githubusercontent.com/63067642/81965666-a9c71700-9618-11ea-8207-e8d6a3f94ece.PNG)
 
