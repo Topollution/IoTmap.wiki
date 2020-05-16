@@ -474,8 +474,8 @@ Perspectiva
 
 ![arriba plano](https://user-images.githubusercontent.com/63067642/82117120-70a0bb00-976e-11ea-85ae-10418c3a03e6.png)
 
-![Sim costado](https://user-images.githubusercontent.com/63067642/81965666-a9c71700-9618-11ea-8207-e8d6a3f94ece.PNG)
-
+Chasis costado/Aldeak
+![costado plano](https://user-images.githubusercontent.com/63067642/82117327-71861c80-976f-11ea-8801-edb9646c7424.png)
 ![Sim arriba](https://user-images.githubusercontent.com/63067642/81965674-ac297100-9618-11ea-8390-b1a458467ed5.PNG)
 
 ### Dispositivo LoRa
