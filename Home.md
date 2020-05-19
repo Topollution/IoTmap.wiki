@@ -472,7 +472,7 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 
 Perspectiva
 
-![arriba plano](https://user-images.githubusercontent.com/63067642/82117120-70a0bb00-976e-11ea-85ae-10418c3a03e6.png)
+![sin8080 75](https://user-images.githubusercontent.com/63067642/82355694-da38f780-9a02-11ea-8aed-80d0e0a4d525.PNG)
 
 Chasis costado/Aldeak
 ![costado plano](https://user-images.githubusercontent.com/63067642/82117327-71861c80-976f-11ea-8801-edb9646c7424.png)
