@@ -478,6 +478,10 @@ Chasis costado/Aldeak
 
 ![costado 808 75](https://user-images.githubusercontent.com/63067642/82355735-e624b980-9a02-11ea-8e73-3d74e1be4868.PNG)
 
+Distribución/Banaketa
+
+![base 75](https://user-images.githubusercontent.com/63067642/82356219-9b577180-9a03-11ea-9d8d-2c46c5248cb5.PNG)
+
 
 
 ### Dispositivo LoRa
