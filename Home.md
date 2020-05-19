@@ -485,11 +485,17 @@ Distribución/Banaketa
 
 
 ### Dispositivo LoRa
+Perspectiva
+
 ![Lora perspectiva](https://user-images.githubusercontent.com/63067642/81965930-0a565400-9619-11ea-8efd-f245451f9895.PNG)
 
-![Lora costado](https://user-images.githubusercontent.com/63067642/81965932-0b878100-9619-11ea-8f58-8f5b7dd4e5e1.PNG)
+Chasis costado/Aldeak
 
-![lora arriba](https://user-images.githubusercontent.com/63067642/81965936-0d514480-9619-11ea-852c-267e2118f5c6.PNG)
+![lora costado](https://user-images.githubusercontent.com/63067642/82357383-52082180-9a05-11ea-8187-d63196ac828b.PNG)
+
+Distribución/Banaketa
+
+
 
 
 
