@@ -507,6 +507,7 @@ Modulu bakoitza erabilitako teknologiaren ara behera desberdindu da eta bakoitze
 ![presupuesto sim808](https://user-images.githubusercontent.com/63067642/82360521-d197ef80-9a09-11ea-9e69-760e125f6259.PNG)
 
 ### Dispositivo LoRa
+![presupuesto LoRa](https://user-images.githubusercontent.com/63067642/82360758-20de2000-9a0a-11ea-90c9-2405dacf44d1.PNG)
 
 
 
