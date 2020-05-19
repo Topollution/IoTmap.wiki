@@ -495,6 +495,8 @@ Chasis costado/Aldeak
 
 Distribución/Banaketa
 
+![lora distribucion](https://user-images.githubusercontent.com/63067642/82357436-6a783c00-9a05-11ea-8bf7-8899f513f820.PNG)
+
 
 
 
