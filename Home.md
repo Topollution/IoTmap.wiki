@@ -475,8 +475,10 @@ Perspectiva
 ![sin8080 75](https://user-images.githubusercontent.com/63067642/82355694-da38f780-9a02-11ea-8aed-80d0e0a4d525.PNG)
 
 Chasis costado/Aldeak
-![costado plano](https://user-images.githubusercontent.com/63067642/82117327-71861c80-976f-11ea-8801-edb9646c7424.png)
-![Sim arriba](https://user-images.githubusercontent.com/63067642/81965674-ac297100-9618-11ea-8390-b1a458467ed5.PNG)
+
+![costado 808 75](https://user-images.githubusercontent.com/63067642/82355735-e624b980-9a02-11ea-8e73-3d74e1be4868.PNG)
+
+
 
 ### Dispositivo LoRa
 ![Lora perspectiva](https://user-images.githubusercontent.com/63067642/81965930-0a565400-9619-11ea-8efd-f245451f9895.PNG)
