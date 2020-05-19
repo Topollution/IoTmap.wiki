@@ -497,6 +497,14 @@ Distribución/Banaketa
 
 ![lora distribucion](https://user-images.githubusercontent.com/63067642/82357436-6a783c00-9a05-11ea-8bf7-8899f513f820.PNG)
 
+# PRESUPUESTO/AURREKONTUA
+### Dispositivo SIM 808
+El coste del módulo está  detallado por la tecnología utilizada y el material necesario para su funcionamiento.
+
+Modulu bakoitza erabilitako teknologiaren ara behera desberdindu da eta bakoitzean erabilitako materiala azalduz.
+
+
+
 
 
 
