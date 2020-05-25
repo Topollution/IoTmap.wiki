@@ -231,7 +231,7 @@ Se utiliza una batería de tipo LiPo con una capacidad 2150mAh. Por esto son tan
 
 2150 ma-ko edukiera duen LiPo motako bateria bat erabiltzen da. Horregatik iturri kommutatuak hain garrantzitsuak dira, bateria mota honen hauskortasuna oso handia delako.
 
-#### 3.2.2.2.CONTROLADOR LORA/ LoRa KONTROLADOREA
+#### 3.3.2.2.CONTROLADOR LORA/ LoRa KONTROLADOREA
 
 El controlador que utiliza este módulo es una placa esp-32 firebeetle con el objetivo de controlar todas las partes del módulo, por un lado capta los valores  de CO, CO2, dB (decibeles) y GPS, por otro calcula todas las mediciones para extraer el valor concreto.
 Además esta placa cuenta con wifi integrado por lo que permite conectarse a la nube de forma inalámbrica.
@@ -321,7 +321,7 @@ MQ135: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabilt
 
 MG811: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabiltzen dena. Ezaugarriak ikusita, egokia da CO2 detektatzeko.
 
-#### 3.2.3.2.1.CALIBRACIÓN/KALIBRAZIOA
+#### 3.3.3.2.1.CALIBRACIÓN/KALIBRAZIOA
 Estos módulos están formados por una resistencia electroquímica la cual necesita calentarse para alcanzar su temperatura óptima de trabajo. El tiempo estimado es de 24-48H.
 
 Modulu horiek erresistentzia elektrokimiko batez osatuta daude, eta berotu egin behar dira laneko tenperatura optimoa lortzeko. Neurketak egiteko 24-48 ordu berotzen egon behar dira.
@@ -333,9 +333,9 @@ En este apartado se analizan los distintos consumos del dispositivo así como la
 
 Atal honetan, gailuaren kontsumoak aztertzen dira eta baita ere zer potentzia sor dezakeen ere. Ez dira datu teorikoak, baizik eta amaitutako gailuan egindako neurketen emaitzak dira.
 
-## 4.2.Dispositivo SIM 808
+## 4.1.Dispositivo SIM 808
 ![tabla1](https://user-images.githubusercontent.com/63067642/81277656-fdec5d00-9054-11ea-9f2f-484cd931e6e1.PNG)
-## 4.3.Dispositivo LoRa
+## 4.2.Dispositivo LoRa
 ![tabla2](https://user-images.githubusercontent.com/63067642/81277890-4c016080-9055-11ea-8747-301970fe1daa.PNG)
 
 # 5.Puesta a punto y testeo/Martxan jartzea eta testatzea
