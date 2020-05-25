@@ -458,7 +458,9 @@ Shield SIM 808 es alimentado por 5V y masa por el microcontrolador de Arduino, p
 Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza masa izanik.  Co marra urdina A0 arduinoaren pinean, CO2 marra berdea A1 arduinoaren pinean eta audio-marra morea A2 arduinoaren pinean kokatuta daude.
 
 ### Dispositivo LoRa
-![esq elec  LoRa](https://user-images.githubusercontent.com/63067642/81283075-5c690980-905c-11ea-81a7-deef4c5fb568.PNG)
+
+![LoRa esq electrico-Electronico](https://user-images.githubusercontent.com/63067642/82841838-cba58100-9ed7-11ea-9580-ec3dae487cf5.PNG)
+
 ![lora circuito](https://user-images.githubusercontent.com/63067642/81330105-e71f2800-909f-11ea-9121-7936376a6f44.png)
 
 Los sensores son alimentados a 5V, linea roja, masa linea negra y la información de cada uno: CO linea azul al pin de LoRa A1, CO2 linea verde al pin  A2 , el sensor de audio linea morada al pin A3 y el GPS linea azul oscuro al pin A4.
