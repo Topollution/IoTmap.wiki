@@ -108,11 +108,11 @@ GPS sentsorea
 Naranja: 
 Neurketak (sentsore multzoa) 
 
-## 3.2.PARTES/ATALAK
+## 3.3.PARTES/ATALAK
 
- ### 3.2.1.** Dispositivo SIM 808**
+ ### 3.3.1.** Dispositivo SIM 808**
  
-3.2.1.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+3.3.1.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
 
 Al ser autosuficiente no necesita enchufarse mediante cableado a nada, obtiene su potencia desde una placa fotovoltaica de una batería para acumular la energía y una fuente de alimentación conmutada para tramitar la potencia.
 
@@ -122,7 +122,7 @@ Ez du kanpoko energia iturririk behar beraz autosufizientea da enegiari dagokion
 * LM2596 DC-DC step-down: DC-DC 7V 35V Step-down ajustable. CC/CV módulo de fuente de alimentación.
 * BATERÍA DE LITIO Rhino 1750:  2C,7.4V. Almacena la energía de la placa solar, para alimentar el módulo.
 
-#### 3.2.1.2.MICROCONTROLADOR/MIKROKONTROLAGAILUA ARDUINO UNO
+#### 3.3.1.2.MICROCONTROLADOR/MIKROKONTROLAGAILUA ARDUINO UNO
 
 CARACTERÍSTICAS/EZAUGARRIAK
 
@@ -187,7 +187,7 @@ Plaka konpilatutako programa transferitzeko konputagailu batera konektatzea ahal
 5 V-ko energia terminalak ditu, USB portuaren bidez plakatik aparte elikatzea ahalbidetzen duena, eta, beraz, ez da beste elikadura iturririk behar.
 
 
-#### 3.2.1.3.SIM 808 (Shield)
+#### 3.3.1.3.SIM 808 (Shield)
 
 CARACTERÍSTICAS/EZAUGARRIAK
 
@@ -207,9 +207,9 @@ Los datos recogidos por los sensores son gestionados mediante Arduino, el cual l
 
 Sentsoreek bildutako datuak Arduinok kudeatzen ditu, eta Arduinok kalibratu eta ordenatu egiten ditu, ondoren hodeira bidaltzeko. Shield-a (hedapen txartela) SIM 808 da GPRS bidez Internetera konektatzeko arduraduna eta datuak hodeira bidaltzen ditu. Horretarako, telefono-txartel bat (SIM) behar da.
 
-### 3.2.2.** Dispositivo LoRa**
+### 3.3.2.** Dispositivo LoRa**
 
-3.2.2.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
+3.3.2.1.FUENTE DE ALIMENTACIÓN/ELIKATZE ITURRIA
 
 Al ser autosuficiente no necesita enchufarse mediante cableado a nada, obtiene su potencia desde una placa fotovoltaica de una batería para acumular la energía y dos fuentes de alimentación conmutadas para tramitar la potencia.
 
@@ -242,7 +242,7 @@ Gainera, plaka honek wifi integratua du eta beraz, hodeiarekin haririk gabe kone
 ![lora ranger](https://user-images.githubusercontent.com/63067642/81373871-0d73b080-90fe-11ea-8f74-127a515dc0a1.PNG)
 
 
-#### 3.2.2.3.LORA SHIELD
+#### 3.3.2.3.LORA SHIELD
 
 Es una segunda placa muy similar al controlador que se encaja sobre el. Este shield otorga tecnología LoRa (Long Range) de radiofrecuencia de muy bajo consumo, por lo que el módulo utiliza esta tecnología para comunicarse. 
 
@@ -270,20 +270,20 @@ Lan maiztasuna: 868 Mhz Europan, 915 Mhz Amerikan eta 433 Mhz Asian.
 LoRa modulu honen bidez, informazioa lortzen da eta beste modulu batera bidaltzen da. Gateway funtzioa egiten duen. Hau da, web gunera igotzen du.
 
 
-#### 3.2.2.4.LoRa RECEPTOR
+#### 3.3.2.4.LoRa RECEPTOR
 
 Esta tecnología requiere de otro dispositivo del mismo tipo al mencionado, requiere un receptor, se utiliza otro controlador con shield para recibir esos datos, una vez los reciba desde una distancia máxima de 10 km esta placa con conectividad wifi lo subirá a la nube.
 
 Teknologia horrek, mota bereko beste gailu bat behar du. Kontrolagailu bat erabiltzen da datu horiek jasotzeko, eta gehienez ere 10 km-ko distantziatik jasotzen dituenean. Wifi konektagarritasuna duen plaka horrek hodeira igoko du.
 
 
-## 3.2.3.SENSORES/SENTSOREAK
+## 3.3.3.SENSORES/SENTSOREAK
 
 Los dos  módulos, tanto SIM 808 como LoRa, utilizan los mismos sensores para medir distintos valores, dos de los sensores son de gases, CO y CO2 luego hay un sonómetro para medir el ruido y por último un módulo GPS para conocer la localización exacta.
 
 Bi moduluek, SIM 808k eta LoRak, hainbat balio neurtzeko sentsoreak dituzte, bi sentsore gasenak dira, Co eta CO2, gero sonometro bat dago zarata neurtzeko eta azkenik GPS modulu bat kokapen zehatza ezagutzeko.
 
-### 3.2.3.1.SONOMETRO/SONOMETROA
+### 3.3.3.1.SONOMETRO/SONOMETROA
 
 Se trata de el sensor de contaminación acústica, utilizamos el sensor max-9814, para obtener su valor en dB (decibeles, unidad estandarizada) se hacen 10 mediciones del sensor, luego se separan las señales alternas y directas (porque el micrófono trabaja con un offset), se rectifican las alternas y finalmente se hace una media de todas y multiplica por un dígito para enviarlo como dB.
 
@@ -297,11 +297,11 @@ Este sensor de sonido incluye un micrófono electret de 20 a 20Khz, para la ampl
 
 Soinu-sentsore horrek mikrofono electret bat du 20 hz-tik 20Khz-ra bitarteko soinuak detektatzen dituena,  anplifikaziorako Max 9814 bat erabiltzen du, zarata asko murrizten duena.
 
-#### 3.2.3.1.1.CALIBRACIÓN/KALIBRAZIOA
+#### 3.3.3.1.1.CALIBRACIÓN/KALIBRAZIOA
 ![sensor](https://user-images.githubusercontent.com/63067642/81166755-527bd380-8f94-11ea-8393-4084b183ac5f.png)
 ![senso 2](https://user-images.githubusercontent.com/63067642/81166762-560f5a80-8f94-11ea-9714-12eb1b647ae9.png)
 
-### 3.2.3.2.GASES/GASAK
+### 3.3.3.2.GASES/GASAK
 
 Para medir dos distintos gases se han utilizado dos distintos sensores, el CO se mide mediante el sensor MQ-135 y el CO2 mediante el MG-811, y pese a ser distintos en cuanto a la familia y a cómo medirlos el funcionamiento es exactamente el mismo. Ambos sensores consisten en una resistencia electro-química que reacciona al entrar en contacto con otros gases y hacen que el valor de la resistencia cambie. Para que esto sea posible deben estar funcionando a una temperatura óptima, por lo que tienen una segunda resistencia interna para calentar los módulos. Y para hacer mediciones estables tienen que estar constantemente encendidas. Para captar el valor se realizan varias mediciones seguidas, se hace una media y se mapean para enviarlo en la unidad deseada, partículas por millón (PPM).
 
