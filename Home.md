@@ -401,6 +401,10 @@ Bestalde, sentsoreek airearekin kontaktuan egon behar dute neurketak egin al iza
 
 * Información y características de [SIM 808/SIM 808](https://www.openimpulse.com/blog/products-page/product-category/2-1-gsm-gps-sim808-module/) informazioa eta ezaugarriak.
 
+## 7.2.DISPOSITIVO LoRa
+* Información de [LoRa/LoRa.ren](https://lorawan.es/) informazioa.
+ 
+* Características [LoRa/LoRa.ren ](http://www.dset-energy.com/2019/07/12/descripcion-lorawan/) ezaugarriak.
 
 
 # 8.ANEXO/ERANTSIA
