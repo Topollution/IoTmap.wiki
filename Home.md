@@ -61,7 +61,7 @@ LoRa moduluekiko abantaila nagusia da estaldurarik (kobertura) edo LoRarik ez da
 Esta tecnología  permite tener más de un receptor de datos, cada uno de ellos con sus sensores como en el módulo  anteriormente citado SIM 808. Los datos captados por cada módulo es enviado a un único [gateway](https://github.com/Topollution/IoTmap/blob/master/LoRa%20HARTZAILEA.txt). La transmisión  de la información entre el módulo de detectores y receptor gateway es mediante la  tecnología LoRa. El gateway se conecta mediante wifi para enviar los datos de contaminación a la nube.
 La ventaja respecto al Módulo SIM808 es que no necesita de comunicación. mediante tarjeta SIM por cada detector.
 
-Lora, haririk gabeko transmisio-teknologia bat da, datuak oso distantzia luzera eta energia-kontsumo txikiarekin komunikatzeko aukera ematen duena (~ 100mW).
+[LoRa](https://github.com/Topollution/IoTmap/blob/master/LoRa%20Igorle%20.txt), haririk gabeko transmisio-teknologia bat da, datuak oso distantzia luzera eta energia-kontsumo txikiarekin komunikatzeko aukera ematen duena (~ 100mW).
 Teknologia horrek [datu-hartzaile](https://github.com/Topollution/IoTmap/blob/master/LoRa%20HARTZAILEA.txt) bat baino gehiago izatea ahalbidetzen du. Horietako bakoitzak bere sentsoreak dituela, lehengo atalean aipatutako SIM 808 moduluan bezala. Modulu bakoitzean jasotako datuak gateway bakarrera bidaltzen dira. Sentsoreak dituen moduluaren eta gateway hartzailearen arteko informazioaren transmisioa LoRa teknologiaren bidez egiten da. Gateway wifi bidez konektatzen da, kutsaduraren datuak hodeira bidaltzeko.
 SIM808 moduluarekiko abantaila da ez duela komunikaziorik behar dispositibo bakoitzeko SIM txartelaren bidez lortzen baitu konexioa odeiarenkin.
 
