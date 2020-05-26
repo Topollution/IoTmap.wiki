@@ -334,6 +334,45 @@ Esta tecnología requiere de otro dispositivo del mismo tipo al mencionado, requ
 
 Teknologia horrek, mota bereko beste gailu bat behar du. Kontrolagailu bat erabiltzen da datu horiek jasotzeko, eta gehienez ere 10 km-ko distantziatik jasotzen dituenean. Wifi konektagarritasuna duen plaka horrek hodeira igoko du.
 
+Programa
+
+```cp
+  if((wifiMulti.run() == WL_CONNECTED)) {
+
+        HTTPClient http;
+        Serial.println("baba");
+        Serial.println(topostring);
+        Serial.println("http://topollution.herokuapp.com/api/device?device_id=2&latitud=43.315458&longitud=-1.912590&dbs=76&co2=591&co=2&net=lora&bateria=7.4");
+        USE_SERIAL.print("[HTTP] begin...\n");
+        // configure traged server and url
+        //http.begin("https://www.howsmyssl.com/a/check", ca); //HTTPS
+
+        http.begin(topostring); //HTTP
+
+        USE_SERIAL.print("[HTTP] GET...\n");
+        // start connection and send HTTP header
+        int httpCode = http.GET();
+
+        // httpCode will be negative on error
+        if(httpCode > 0) {
+            // HTTP header has been send and Server response header has been handled
+            USE_SERIAL.printf("[HTTP] GET... code: %d\n", httpCode);
+
+            // file found at server
+            if(httpCode == HTTP_CODE_OK) {
+                String payload = http.getString();
+                USE_SERIAL.println(payload);
+            }
+        } else {
+            USE_SERIAL.printf("[HTTP] GET... failed, error: %s\n", http.errorToString(httpCode).c_str());
+        }
+delay(8000);
+        http.end();
+    }   
+}
+
+```
+
 
 ## 3.3.3.SENSORES/SENTSOREAK
 
