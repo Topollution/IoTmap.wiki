@@ -590,6 +590,9 @@ Atal honetan shield SIM 808 eta LoRa moduluak osatzen dituen elektronika deskrib
 
 ![Captura](https://user-images.githubusercontent.com/63067642/82841788-9a2cb580-9ed7-11ea-88a9-dee1f66ec90d.PNG)
 
+Conexión electrica-electronica de Arduino + Shield SIM 808/Arduino + shield SIm 808. ren konexio elektriko-elektronikoa.
+ 
+
 ![jconexion electrica sim](https://user-images.githubusercontent.com/63067642/81472402-30828b00-91f8-11ea-8fe6-d7ecc1f1571d.png)
 
 Los sensores son alimentados a 5V, linea roja, masa linea negra y la información de cada uno: CO linea azul al pin de arduino A0, CO2 linea verde al pin de arduino A1 y el sensor de audio linea morada al pin de arduino A2.
@@ -600,6 +603,9 @@ Sentsoreak 5Vtara elikatzen dira, marra gorriaz adierazita, eta marra beltza mas
 ### Dispositivo LoRa
 
 ![LoRa esq electrico-Electronico](https://user-images.githubusercontent.com/63067642/82841838-cba58100-9ed7-11ea-9580-ec3dae487cf5.PNG)
+
+Conexión electrica-electronica de LoRA/LoRa.ren konexio elektriko-elektronikoa.
+
 
 ![lora circuito](https://user-images.githubusercontent.com/63067642/81330105-e71f2800-909f-11ea-9121-7936376a6f44.png)
 
