@@ -23,7 +23,7 @@ Gailuak LoRa edo SIM808 motakoak izan daitezke. Modulu horiek airearen kalitatea
 Beste ezaugarri garrantzitsu bat da, energetikoki autonomoa dela. Eguzki-plakari esker bateria bat kargatzen du elikadura enegetiarekiko independentea lortuz , honekin edozein lekutan instalatu daiteke, adibidez, farola, zutoin, horma eta abarretan.
 Egiten dituen neurketak hodeira igotzen dira eta grafikoen bidez parametrizatutako datuak ikusgai daude ToPollution webgunean bertan. Webgune hori gaituta dago nahi adina gailu gehitzeko. Datuak publikoak edo pribatuak izan daitezke. Jakin daitezkeen beste datu batzuk hauek dira: gailuen kokapena(GPS) , bateriaren egoera eta eguneratutako ordua.
 
-Los datos para acceder ala Web y resgistrarse son estos: 
+Los datos para acceder ala Web y registrarse son estos: 
 
 Webgunean sartzeko eta erregistratzeko datuak: 
 
