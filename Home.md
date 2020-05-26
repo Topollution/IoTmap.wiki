@@ -196,6 +196,30 @@ Este módulo está  preparado para detectar los niveles de CO, CO2 y la contamin
 
 Modulu hau prestatuta dago kokatuta dagoen puntuan dauden Co, CO2 mailak eta kutsadura akustikoa detektatzeko. Shield SIM 808k duen GPS integratuari esker, moduluaren kokapena egiazta daiteke.
 SIM808 modulua GSM/GPRS lau aldeko modulu oso bat da, satelite bidezko nabigaziorako GPS teknologia konbinatzen duena. GPRS eta GPS SMT pakete batean txertatzen dituen diseinu trinkoak denbora eta kostu handiak aurreztuko ditu bezeroek GPSrako gaitutako aplikazioak gara ditzaten. GPS funtzio eta industriaren interfaze estandar batekin, aktibo aldakorrak edozein kokapenetan eta edozein unetan seinale-estaldurarekin arakatzea ahalbidetzen du.
+```cp
+     if (!fona.enableGPS(true))
+          Serial.println(F("Failed to turn on"));
+          delay (4000);
+          
+          if (!fona.enableGPRS(false))
+          Serial.println(F("Failed to turn off"));
+          delay (4000);
+          
+          if (!fona.enableGPRS(true))
+          Serial.println(F("Failed to turn on"));
+          delay (4000);
+          
+      float latitude, longitude, speed_kph, heading, speed_mph, altitude;
+        boolean gps_success = fona.getGPS(&latitude, &longitude, &speed_kph, &heading, &altitude);
+        
+        if (gps_success) {
+
+        Serial.println(latitude, 6);
+        
+        Serial.println(longitude, 6);
+        }
+```
+
 
 
 INTERFACES DE COMUNICACIÓN / Komunikazio-interfazeak
@@ -206,6 +230,28 @@ Los datos recogidos por los sensores son gestionados mediante Arduino, el cual l
 ![](https://user-images.githubusercontent.com/63067642/81161310-ac2bd000-8f8b-11ea-879c-f9726c009247.PNG)
 
 Sentsoreek bildutako datuak Arduinok kudeatzen ditu, eta Arduinok kalibratu eta ordenatu egiten ditu, ondoren hodeira bidaltzeko. Shield-a (hedapen txartela) SIM 808 da GPRS bidez Internetera konektatzeko arduraduna eta datuak hodeira bidaltzen ditu. Horretarako, telefono-txartel bat (SIM) behar da.
+```cp
+  // Print module IMEI number.
+  char imei[16] = {0}; // MUST use a 16 character buffer for IMEI!
+  uint8_t imeiLen = fona.getIMEI(imei);
+  if (imeiLen > 0) {
+    Serial.print("Module IMEI: "); 
+Serial.println(imei);
+  }
+
+  fona.setGPRSNetworkSettings(F("internet.euskaltel.mobi"), F("CLIENTE"), F("EUSKALTEL"));
+  fona.setHTTPSRedirect(true);
+ // Unlock the SIM with a PIN code
+        char PIN[4]= "4998";
+        Serial.println(PIN);
+        Serial.print(F("Unlocking SIM card: "));
+        if (! fona.unlockSIM(PIN)) {
+          Serial.println(F("Failed"));
+        } else {
+          Serial.println(F("OK!"));
+        }
+```
+
 
 ### 3.3.2.** Dispositivo LoRa**
 
@@ -289,6 +335,21 @@ Se trata de el sensor de contaminación acústica, utilizamos el sensor max-9814
 
 Kutsadura akustikoaren sentsorea max-9814 deitzen da, haren balioa dB-n lortzeko (dezibelak, unitate estandarizatua da) sentsorearen 10 neurketa egiten ditu, gero seinale alternatiboak eta zuzenak bereizten dira (mikrofonoak offset batekin lan egiten duelako), txandakako seinaleak zuzentzen dira eta gero guztien batezbestekoa egiten da. Amaitzeko datuari biderketa bat egiten zaio datu hau dBtan bidaltzeko.
 
+```cp
+
+ float batezBestekoa = getbatezBestekoa (n_Samples);
+  //Serial.print ("sensorValueEskala: ");
+  //Serial.println (sensorValueEskala);
+  Serial.print ("batezBestekoa: ");
+  Serial.println (batezBestekoa);
+int dB_tan = 20 * log (batezBestekoa);
+  Serial.print ("dB_tan: ");
+  Serial.println (dB_tan);
+
+ delay (4000);
+   Serial.println(dB_tan);
+```
+
 Caracteristicas /Ezaugarriak
 
 Este sensor de sonido incluye un micrófono electret de 20 a 20Khz, para la amplificación utiliza un MAX 9814 que cuenta con una importante reducción de ruido.
@@ -306,6 +367,36 @@ Soinu-sentsore horrek mikrofono electret bat du 20 hz-tik 20Khz-ra bitarteko soi
 Para medir dos distintos gases se han utilizado dos distintos sensores, el CO se mide mediante el sensor MQ-135 y el CO2 mediante el MG-811, y pese a ser distintos en cuanto a la familia y a cómo medirlos el funcionamiento es exactamente el mismo. Ambos sensores consisten en una resistencia electro-química que reacciona al entrar en contacto con otros gases y hacen que el valor de la resistencia cambie. Para que esto sea posible deben estar funcionando a una temperatura óptima, por lo que tienen una segunda resistencia interna para calentar los módulos. Y para hacer mediciones estables tienen que estar constantemente encendidas. Para captar el valor se realizan varias mediciones seguidas, se hace una media y se mapean para enviarlo en la unidad deseada, partículas por millón (PPM).
 
 Bi gas ezberdin neurtzeko bi sentsore ezberdin erabili dira, CO-a, MQ-135 sentsorearen bidez eta CO2-a MG-811 sentsorearen bidez. Bi sentsore erabili arren, funtzionamendua berdina da. Bi sentsore horiek erresistentzia elektrokimiko bat dute, eta beste gas batzuekin kontaktuan jartzean, erreakzionatzen dute eta erresistentziaren balioa aldatzen da. Hori posible izan dadin, tenperatura egoki batean funtzionatu behar dute, honetarako,  barne-erresistentzia bat dute moduluak berotzeko. Neurketa egonkorrak egiteko, etengabe piztuta egon behar dute. Balioa atzemateko hainbat neurketa egiten dira jarraian, batez besteko bat egiten da eta eskalan jartzen dira nahi den unitatean bidaltzeko, ohiko unitatea patikula milioikoi da (ppm).
+```cp
+float MQResistanceCalculation(int raw_adc){
+  return ( ((float)RL_VALUE*(1023-raw_adc)/raw_adc));
+} 
+float MQCalibration(int mq_pin){
+  int i;
+  float val=0;
+for (i=0;i<CALIBARAION_SAMPLE_TIMES;i++) {            //take multiple samples
+    val += MQResistanceCalculation(analogRead(mq_pin));
+    delay(CALIBRATION_SAMPLE_INTERVAL);
+  }
+  val = val/CALIBARAION_SAMPLE_TIMES;                   //calculate the average value
+  val = val/RO_CLEAN_AIR_FACTOR;                        //divided by RO_CLEAN_AIR_FACTOR yields the Ro 
+  return val; 
+}
+float MQResistanceCalculation(int raw_adc){
+  return ( ((float)RL_VALUE*(1023-raw_adc)/raw_adc));
+} 
+float MQCalibration(int mq_pin){
+  int i;
+  float val=0;
+for (i=0;i<CALIBARAION_SAMPLE_TIMES;i++) {            //take multiple samples
+    val += MQResistanceCalculation(analogRead(mq_pin));
+    delay(CALIBRATION_SAMPLE_INTERVAL);
+  }
+  val = val/CALIBARAION_SAMPLE_TIMES;                   //calculate the average value
+  val = val/RO_CLEAN_AIR_FACTOR;                        //divided by RO_CLEAN_AIR_FACTOR yields the Ro 
+  return val; 
+}
+```
 
 Características/Ezaugarriak
 
@@ -320,6 +411,51 @@ MQ135: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabilt
 ![Captura gas2](https://user-images.githubusercontent.com/63067642/81169120-97096e00-8f98-11ea-9cc3-e2d593dbdcc6.PNG)
 
 MG811: Gas arriskutsuen sentsore bat da airearen kalitatea kontrolatzeko erabiltzen dena. Ezaugarriak ikusita, egokia da CO2 detektatzeko.
+```cp
+  rs = rs/READ_SAMPLE_TIMES; 
+  return rs;  
+} 
+int MQGetGasPercentage(float rs_ro_ratio, int gas_id){
+  if ( gas_id == GAS_CO ) {
+     return MQGetPercentage(rs_ro_ratio,COCurve);
+  }  
+  return 0;
+}
+int  MQGetPercentage(float rs_ro_ratio, float *pcurve){
+  return (pow(10,( ((log(rs_ro_ratio)-pcurve[1])/pcurve[2]) + pcurve[0])));
+}
+
+
+
+
+float getbatezBestekoa(int n) { // hacemos "n" mediciones 
+ float SUMA_n = 0;
+ for (int i = 0; i < n; i++) { 
+  sensorValue = analogRead(A3); 
+  //alternoa DC-ra pasa (errektifikatu)
+  if (sensorValue < 248){
+    sensorValue = (248-sensorValue) + 248;
+  }  
+  //sensorValue bariblea 0 eta 255 artean mapeatzea
+  sensorValueEskala = map (sensorValue, 248, 490, 0, 255);
+   SUMA_n += sensorValueEskala;
+ }
+ return( SUMA_n /n); // Promedio
+}
+
+void CO2()  
+{
+int co2now[10];                               //int lecturas co2 
+int co2raw = 0;                               //int valor raw  co2
+int co2comp = 0;                              //int para conpensacion co2 
+int co2ppm = 0;                               //int valor en ppm
+int zzz = 0;                                  //int para sumar mediciones
+
+  for (int x = 0;x<10;x++){                   //samplpe co2 10x over 2 seconds
+    co2now[x]=analogRead(A2);
+    delay(200);
+  }
+```
 
 #### 3.3.3.2.1.CALIBRACIÓN/KALIBRAZIOA
 Estos módulos están formados por una resistencia electroquímica la cual necesita calentarse para alcanzar su temperatura óptima de trabajo. El tiempo estimado es de 24-48H.
