@@ -57,7 +57,7 @@ LoRa moduluekiko abantaila nagusia da estaldurarik (kobertura) edo LoRarik ez da
 
 
 #### 3.1.2.LoRa
-LoRa es una tecnología de transmisión inalámbrica, que permite comunicar datos a muy larga distancia y con bajo consumo de energía (~100mW). 
+[LoRa](https://github.com/Topollution/IoTmap/blob/master/LoRa%20Igorle%20.txt) es una tecnología de transmisión inalámbrica, que permite comunicar datos a muy larga distancia y con bajo consumo de energía (~100mW). 
 Esta tecnología  permite tener más de un receptor de datos, cada uno de ellos con sus sensores como en el módulo  anteriormente citado SIM 808. Los datos captados por cada módulo es enviado a un único gateway. La transmisión  de la información entre el módulo de detectores y receptor gateway es mediante la  tecnología LoRa. El gateway se conecta mediante wifi para enviar los datos de contaminación a la nube.
 La ventaja respecto al Módulo SIM808 es que no necesita de comunicación. mediante tarjeta SIM por cada detector.
 
