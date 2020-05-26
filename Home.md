@@ -3,7 +3,7 @@
 
 
 # 1.INTRODUCCIÓN/SARRERA
-Este proyecto consisten en realizar mediciones constantemente de los niveles de ruido y contaminación del aire de diferentes zonas urbanas. Asimismo estos datos serán gestionados y parametrizados en una Web que se ha creado explícitamente para ello y que nos reportará una visión gráfica del estado de contaminación en la ciudad. Esto permitirá mantener informada a la sociedad en general de la contaminación existente la ubicación del dispositivo. 
+Este proyecto consisten en realizar mediciones constantemente de los niveles de ruido y contaminación del aire de diferentes zonas urbanas. Asimismo estos datos serán gestionados y parametrizados en la Web https://topollution.herokuapp.com que se ha creado explícitamente para ello y que nos reportará una visión gráfica del estado de contaminación en la ciudad. Esto permitirá mantener informada a la sociedad en general de la contaminación existente la ubicación del dispositivo. 
 Es un proyecto multidisciplinar llevado a cabo por alumnos de Don Bosco y de Zubiri Manteo. Los primeros se encargan de las mediciones y de llevar los datos a la nube, y los de Zubiri Manteo han diseñado el soporte web.
 
 Proiektu honen bidez, hiriguneetako zarata-mailak eta airearen kutsadura etengabe neurtu nahi dira. Era berean, datu horiek kudeatu eta parametrizatu egingo dira esplizituki zeregin hauek egingo dituen Web orri batean. Webgune horrek hiriko kutsadura-egoeraren ikuspegi grafikoa emango digu. Horri esker, erabiltzaileak gailuaren kokapenean dagoen kutsaduraren berri izango du noiz nahi. 
@@ -14,12 +14,24 @@ Don Boscoko eta Zubiri Manteoko ikasleek aurrera eramandako diziplina anitzeko p
 La polución es un problema actual debido al aumento considerable en los últimos años. La OMS advierte de los efectos negativos que tiene en la salud de las personas. Con la idea de informar, concienciar y poder tomar medidas al respecto ha surgido este proyecto.
 Los dispositivos pueden ser de tipo LoRa o SIM808. Estos módulos se encargan de la medición de la calidad del aire. Mide en PPM,s (partículas por millón), cuanto mayor sea este dato, mayor será la contaminación en esa zona. Concretamente dispone de dos sensores los cuales detectan la concentración del monóxido de carbono (CO) y el dióxido de carbono (CO2). Además también va instalado un micrófono que detecta el nivel sonoro en decibelios que se encarga de medir la contaminación acústica.
 Otra característica importante es que es energéticamente autónomo. Su independencia de la alimentación gracias a la placa solar que tiene incorporada permite instalarlo en cualquier lugar, p. ej. en una farola, un poste, pared, etc.
-Las mediciones que realiza se suben a la nube y son parametrizadas y visibles mediante gráficos en la propia página web ToPollution, el cual está habilitada para añadir tantos dispositivos como se quiera.  Los datos pueden ser públicos o privados. Otros datos que se pueden conocer son: La ubicación de los dispositivos, el estado de la batería y la hora actualizada. 
+Las mediciones que realiza se suben a la nube y son parametrizadas y visibles mediante gráficos en la propia página web ToPollution, el cual está habilitada para añadir tantos dispositivos como se quiera.  Los datos pueden ser públicos o privados. Otros datos que se pueden conocer son: La ubicación de los dispositivos, el estado de la batería y la hora actualizada.
+
+
 
 Gaur egun, poluzioa arazo larri bihurtu da, azken urteetan nabarmen handitu delako. Pertsonen osasunean dituen ondorio kaltegarriez ohartarazi du OMS-k. Munduko pertxonak informatzeko, kontzientziatzeko eta horri buruzko neurriak hartu ahal izateko asmoarekin sortu da proiektu hau.
 Gailuak LoRa edo SIM808 motakoak izan daitezke. Modulu horiek airearen kalitatea neurtzeaz arduratzen dira. Ppm-tan neurtzen da (partikulak milioi bakoitzeko); zenbat eta handiagoa izan datu horren balioa , orduan eta handiagoa izango da kutsadura eremu horretan. Zehazki, karbono monoxidoaren (Co) eta karbono dioxidoaren (CO2) kontzentrazioa detektatzen duten bi sentsore ditu. Horrez gain, soinuaren maila dezibelioetan neurtzen duen mikrofono bat ere instalatzen da, kutsadura akustikoa neurtzeaz arduratzen dena.
 Beste ezaugarri garrantzitsu bat da, energetikoki autonomoa dela. Eguzki-plakari esker bateria bat kargatzen du elikadura enegetiarekiko independentea lortuz , honekin edozein lekutan instalatu daiteke, adibidez, farola, zutoin, horma eta abarretan.
 Egiten dituen neurketak hodeira igotzen dira eta grafikoen bidez parametrizatutako datuak ikusgai daude ToPollution webgunean bertan. Webgune hori gaituta dago nahi adina gailu gehitzeko. Datuak publikoak edo pribatuak izan daitezke. Jakin daitezkeen beste datu batzuk hauek dira: gailuen kokapena(GPS) , bateriaren egoera eta eguneratutako ordua.
+
+Los datos para acceder ala Web y resgistrarse son estos: 
+
+Webgunean sartzeko eta erregistratzeko datuak: 
+
+Web/Webgunea: https://topollution.herokuapp.com/login
+
+Usuario/Erabiltzailea: donbosco@topollution.com
+
+Contraseña/pasahitza: secret
 
 
 # 3.ESPECIFICACIONES/ZEHAZTAPENAK
