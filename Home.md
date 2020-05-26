@@ -52,7 +52,7 @@ Los datos recogidos por los sensores son gestionados mediante [Arduino](https://
 La principal ventaja respecto a los módulos LoRa es que puede instalarse en aquellos puntos donde no hay cobertura o LoRa y sí se dispone de cobertura telefónica del tipo GPRS. La desventaja es que se necesita de contrato telefónico y de tarjeta SIM.
 
 Modulu hau hainbat puntutan jartzeko prestatuta dago, hala nola faroletan eta hainbat puntutan kokatu daiteke. Gailua kokatuta dagoen hiriko puntuan dauden Co, CO2 mailak eta kutsadura akustikoa jaso eta aztertu ditzake. Shield SIM 808k duen GPS integratuari esker, moduluaren kokapena egiazta daiteke.
-Sentsoreek bildutako datuak Arduinok kudeatzen ditu, eta Arduinok kalibratu eta ordenatu egiten ditu, ondoren hodeira bidaltzeko. Shield-a (hedapen txartela) SIM 808 da GPRS bidez Internetera konektatzen da eta datuak hodeira bidaltzen ditu.
+Sentsoreek bildutako datuak [Arduinok](https://github.com/Topollution/IoTmap/blob/master/SIM%20808%20programa%20(1).txt) kudeatu, kalibratu eta ordenatu egiten ditu, ondoren hodeira bidaltzeko. Shield-a (hedapen txartela) SIM 808 da GPRS bidez Internetera konektatzen da eta datuak hodeira bidaltzen ditu.
 LoRa moduluekiko abantaila nagusia da estaldurarik (kobertura) edo LoRarik ez dagoen puntuetan instalatu daitekeela eta GPRS motako telefono-estaldura (kobertura) dagoela. Desabantaila da telefono-kontratua eta SIM txartela behar dela.
 
 
